@@ -1,0 +1,560 @@
+[
+  {
+    "id": "spreewald",
+    "name": "Spreewald",
+    "federalState": "Brandenburg",
+    "region": "Lower Spreewald (Lübbenau / Lehde area)",
+    "destinationType": "nature",
+    "tagline": "A maze of green canals where the punt replaces the car.",
+    "summary": "The Spree splits into hundreds of small channels here, threading through alder forest, meadows and tiny island villages. You move by flat wooden punt or paddle a canoe yourself, and the pace simply drops. It is quiet, distinctly Sorbian, and unlike anywhere else in Germany.",
+    "moodTags": ["Forest", "Lakes", "Villages", "Quiet nature", "Hidden gems", "Family-friendly", "Romantic escape"],
+    "bestFor": ["slow nature resets", "canoe and punt day trips", "couples", "easy family outings"],
+    "avoidIf": ["you want mountains or big views", "you need lively nightlife"],
+    "idealDays": [2, 3],
+    "startingCityFit": ["Berlin", "Dresden", "Leipzig"],
+    "publicTransportFriendlyScore": 62,
+    "familyFriendlyScore": 80,
+    "soloFriendlyScore": 66,
+    "hiddenGemScore": 72,
+    "mustSeeScore": 58,
+    "natureScore": 84,
+    "cultureScore": 60,
+    "historyScore": 58,
+    "cityVibeScore": 18,
+    "hikingDifficulty": "easy",
+    "heightExposure": "none",
+    "weatherSensitivity": 70,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spreewald%20Kahn.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Spreewald"
+    },
+    "topPOIs": [
+      {
+        "name": "Lehde village",
+        "type": "Historic village",
+        "why": "A car-free island hamlet reached mainly by water, the postcard heart of the Spreewald.",
+        "practicalNote": "Walk or punt in from Lübbenau; no through-roads, so leave the car behind.",
+        "coordinates": { "lat": 51.8597, "lng": 13.9931 }
+      },
+      {
+        "name": "Freilandmuseum Lehde",
+        "type": "Open-air museum",
+        "why": "Original Sorbian farmhouses showing how families lived off the canals and meadows.",
+        "practicalNote": "Combine with a punt tour from Lübbenau; open spring to autumn.",
+        "coordinates": { "lat": 51.8606, "lng": 13.9947 }
+      },
+      {
+        "name": "Lübbenau Hafen (punt harbour)",
+        "type": "Boat harbour",
+        "why": "The main launch point for traditional Kahnfahrt punt tours through the canals.",
+        "practicalNote": "Tours run frequently in season; quieter early morning, busiest midday weekends.",
+        "coordinates": { "lat": 51.8636, "lng": 13.9786 }
+      },
+      {
+        "name": "Schloss Lübbenau",
+        "type": "Castle / park",
+        "why": "A neoclassical manor with a calm park, a gentle anchor for the old town.",
+        "practicalNote": "Now a hotel; the park and grounds are open to stroll through.",
+        "coordinates": { "lat": 51.8642, "lng": 13.9711 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Wotschofska",
+        "type": "Forest inn on the water",
+        "why": "A remote canal-side restaurant deep in the woods, reachable only by boat or footpath.",
+        "bestTime": "Late morning on a weekday",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.8731, "lng": 14.0119 }
+      },
+      {
+        "name": "Schlepzig",
+        "type": "Village in the Lower Spreewald",
+        "why": "A sleepy village with a craft distillery and far fewer day-trippers than Lübbenau.",
+        "bestTime": "Spring and early autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.9344, "lng": 13.8347 }
+      },
+      {
+        "name": "Leipe",
+        "type": "Tiny canal village",
+        "why": "An even smaller island settlement past Lehde, with self-paddle canoe routes.",
+        "bestTime": "Weekday afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.8478, "lng": 14.0181 }
+      }
+    ],
+    "rainyDayOptions": ["Spreewald Therme thermal spa in Burg", "Freilandmuseum Lehde (partly indoor exhibits)", "Spreewälder gherkin and craft producers with tastings", "A long café afternoon in Lübbenau old town"],
+    "coordinates": { "lat": 51.8636, "lng": 13.9786 }
+  },
+  {
+    "id": "mueritz",
+    "name": "Müritz National Park",
+    "federalState": "Mecklenburg-Vorpommern",
+    "region": "Mecklenburg Lake District",
+    "destinationType": "lake",
+    "tagline": "Wide skies, still water and the cry of cranes in autumn.",
+    "summary": "Müritz sits at the edge of Germany's largest inland lake, all beech forest, glassy ponds and reed-lined shores. It is one of the best places in the country to watch ospreys, sea eagles and thousands of migrating cranes. Bring a bike or a canoe and let the flat, quiet land do the rest.",
+    "moodTags": ["Lakes", "Forest", "Quiet nature", "Hidden gems", "Family-friendly", "Hiking"],
+    "bestFor": ["birdwatching", "canoe and cycling trips", "slow nature resets", "families with older kids"],
+    "avoidIf": ["you want mountains or coast", "you need a lot of indoor backup on rainy days"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Berlin", "Hamburg", "Hannover"],
+    "publicTransportFriendlyScore": 45,
+    "familyFriendlyScore": 76,
+    "soloFriendlyScore": 64,
+    "hiddenGemScore": 78,
+    "mustSeeScore": 52,
+    "natureScore": 90,
+    "cultureScore": 38,
+    "historyScore": 40,
+    "cityVibeScore": 12,
+    "hikingDifficulty": "easy",
+    "heightExposure": "none",
+    "weatherSensitivity": 75,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCritz-Nationalpark.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:M%C3%BCritz_National_Park"
+    },
+    "topPOIs": [
+      {
+        "name": "Lake Müritz shore at Waren",
+        "type": "Lakefront town",
+        "why": "The main gateway to the lake, with a harbour, promenade and boat trips onto the Müritz.",
+        "practicalNote": "Waren (Müritz) has the rail station and most lodging; good base for day trips.",
+        "coordinates": { "lat": 53.5167, "lng": 12.6833 }
+      },
+      {
+        "name": "Müritzeum",
+        "type": "Nature centre / aquarium",
+        "why": "A modern visitor centre with Germany's largest freshwater aquarium, perfect for understanding the lakes.",
+        "practicalNote": "In Waren; a reliable rainy-day and family stop. Book ahead in summer.",
+        "coordinates": { "lat": 53.5183, "lng": 12.6739 }
+      },
+      {
+        "name": "Federow crane-watching tower",
+        "type": "Wildlife viewpoint",
+        "why": "An observation platform famous for autumn crane gatherings and resident sea eagles.",
+        "practicalNote": "Best at dawn or dusk in September and October; bring binoculars.",
+        "coordinates": { "lat": 53.4581, "lng": 12.7456 }
+      },
+      {
+        "name": "Specker Horst / Boek area",
+        "type": "Forest and lake trails",
+        "why": "Old beech stands and small lakes on the quieter eastern park, classic Müritz hiking.",
+        "practicalNote": "Cars are limited inside the park; use the shuttle bus or cycle in.",
+        "coordinates": { "lat": 53.3833, "lng": 12.7167 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Ostufer Müritz (eastern shore)",
+        "type": "Wetland and bird zone",
+        "why": "The protected eastern shore with reed beds, ospreys and almost no crowds.",
+        "bestTime": "Early morning, spring through autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 53.4167, "lng": 12.7500 }
+      },
+      {
+        "name": "Granzin and the Havel headwaters",
+        "type": "Canoe launch",
+        "why": "A peaceful starting point for paddling the upper Havel through the park.",
+        "bestTime": "Summer mornings",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 53.3711, "lng": 12.8089 }
+      },
+      {
+        "name": "Käflingsberg observation tower",
+        "type": "Forest viewpoint",
+        "why": "A wooden tower above the beech canopy with wide views over the lake plateau.",
+        "bestTime": "Clear afternoons in autumn",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 53.4044, "lng": 12.7869 }
+      }
+    ],
+    "rainyDayOptions": ["Müritzeum nature centre and aquarium in Waren", "MüritzTherme indoor pool and spa in Röbel", "Müritz-Nationalpark visitor information centre in Federow", "Cafés along the Waren harbour promenade"],
+    "coordinates": { "lat": 53.4500, "lng": 12.7333 }
+  },
+  {
+    "id": "lueneburg-heath",
+    "name": "Lüneburg Heath",
+    "federalState": "Lower Saxony",
+    "region": "Lüneburger Heide",
+    "destinationType": "nature",
+    "tagline": "In late summer the whole moor turns a soft, glowing purple.",
+    "summary": "The Lüneburg Heath is a rare cultural landscape of open heather, juniper, grazing sheep and sandy paths between Hamburg and Hannover. For a few weeks in late summer the heather blooms and the rolling moor turns lilac. It is gentle, flat and made for walking, cycling and horse-drawn carriage rides.",
+    "moodTags": ["Quiet nature", "Hiking", "Villages", "Family-friendly", "Hidden gems", "Forest"],
+    "bestFor": ["heather-bloom walks", "easy cycling", "slow weekends", "families"],
+    "avoidIf": ["you want dramatic scenery or peaks", "you expect city buzz"],
+    "idealDays": [2, 3],
+    "startingCityFit": ["Hamburg", "Hannover", "Bremen"],
+    "publicTransportFriendlyScore": 52,
+    "familyFriendlyScore": 82,
+    "soloFriendlyScore": 62,
+    "hiddenGemScore": 68,
+    "mustSeeScore": 56,
+    "natureScore": 82,
+    "cultureScore": 48,
+    "historyScore": 52,
+    "cityVibeScore": 20,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 68,
+    "bestSeasons": ["summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%BCneburger%20Heide.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:L%C3%BCneburg_Heath"
+    },
+    "topPOIs": [
+      {
+        "name": "Wilseder Berg",
+        "type": "Heath summit",
+        "why": "At 169 m the highest point of the heath, with sweeping views over the open moor.",
+        "practicalNote": "Cars are banned in the core zone; reach it on foot, by bike or horse carriage from Undeloh or Niederhaverbeck.",
+        "coordinates": { "lat": 53.1656, "lng": 9.9347 }
+      },
+      {
+        "name": "Wilsede village",
+        "type": "Car-free heath village",
+        "why": "A preserved hamlet of thatched farmhouses in the middle of the protected heath.",
+        "practicalNote": "No through-traffic; walk or take a Kremser carriage from Undeloh (about 4 km).",
+        "coordinates": { "lat": 53.1606, "lng": 9.9272 }
+      },
+      {
+        "name": "Undeloh",
+        "type": "Gateway village",
+        "why": "A pretty thatched village and the main starting point for trips into the core heath.",
+        "practicalNote": "Good parking, rentals and carriage stands; busiest at weekends in bloom season.",
+        "coordinates": { "lat": 53.1750, "lng": 9.9433 }
+      },
+      {
+        "name": "Wildpark Lüneburger Heide (Nindorf)",
+        "type": "Wildlife park",
+        "why": "Native wildlife including wolves, lynx and birds of prey, very popular with families.",
+        "practicalNote": "Near Hanstedt; allow half a day. Flight shows at set times.",
+        "coordinates": { "lat": 53.2700, "lng": 9.9544 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Totengrund",
+        "type": "Heather basin",
+        "why": "A bowl-shaped valley near Wilsede that glows especially deep purple in bloom.",
+        "bestTime": "Mid-August to early September, early morning",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 53.1564, "lng": 9.9214 }
+      },
+      {
+        "name": "Pietzmoor near Schneverdingen",
+        "type": "Raised bog boardwalk",
+        "why": "A dark peat moor with a wooden circular path, atmospheric and rarely crowded.",
+        "bestTime": "Misty mornings, spring or autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 53.1131, "lng": 9.8089 }
+      },
+      {
+        "name": "Wacholderwald Schmarbeck",
+        "type": "Juniper grove",
+        "why": "A striking stand of tall junipers in the southern heath, far from the main crowds.",
+        "bestTime": "Late afternoon light",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 52.8767, "lng": 10.1392 }
+      }
+    ],
+    "rainyDayOptions": ["Salzmuseum / German Salt Museum in Lüneburg town", "Wildpark Lüneburger Heide (covered enclosures and shows)", "Heide-Park Resort indoor attractions near Soltau", "Cafés and cake in the old salt town of Lüneburg"],
+    "coordinates": { "lat": 53.1656, "lng": 9.9347 }
+  },
+  {
+    "id": "moselle-valley",
+    "name": "Moselle Valley",
+    "federalState": "Rhineland-Palatinate",
+    "region": "Lower Moselle (Cochem to Bernkastel-Kues)",
+    "destinationType": "wine-region",
+    "tagline": "Riesling, hairpin river bends and castles on every slope.",
+    "summary": "The Moselle loops in tight curves between some of the steepest vineyards in the world, with half-timbered wine villages tucked into each bend. You sip Riesling where it grows, climb to a hilltop castle, then drift back down to the river. It is romantic, unhurried and very easy to love.",
+    "moodTags": ["Castles", "Old towns", "Villages", "History", "Romantic escape", "Scenic train journey", "Hiking"],
+    "bestFor": ["wine tasting", "romantic getaways", "castle-and-village day trips", "river cycling"],
+    "avoidIf": ["you dislike steep walks and hills", "you want a lively big city"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Frankfurt", "Cologne", "Düsseldorf"],
+    "publicTransportFriendlyScore": 64,
+    "familyFriendlyScore": 66,
+    "soloFriendlyScore": 64,
+    "hiddenGemScore": 54,
+    "mustSeeScore": 74,
+    "natureScore": 64,
+    "cultureScore": 72,
+    "historyScore": 80,
+    "cityVibeScore": 30,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "moderate",
+    "weatherSensitivity": 55,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cochem%20Reichsburg.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Moselle_valley"
+    },
+    "topPOIs": [
+      {
+        "name": "Reichsburg Cochem",
+        "type": "Hilltop castle",
+        "why": "A romantic neo-Gothic castle towering over Cochem and the river bend below.",
+        "practicalNote": "About a 15-minute uphill walk from town, or take the shuttle; guided tours only.",
+        "coordinates": { "lat": 50.1411, "lng": 7.1639 }
+      },
+      {
+        "name": "Burg Eltz",
+        "type": "Medieval castle",
+        "why": "One of Germany's most beautiful intact castles, hidden in a side valley above the Moselle.",
+        "practicalNote": "Reach via Müden or Wierschem; a forest walk leads to the castle. Cash for tickets helps.",
+        "coordinates": { "lat": 50.2058, "lng": 7.3367 }
+      },
+      {
+        "name": "Bernkastel-Kues old town",
+        "type": "Wine town",
+        "why": "A jewel of crooked half-timbered houses around the famous Marktplatz and Spitzhäuschen.",
+        "practicalNote": "Lovely on foot; pair with a tasting and the chairlift to the Landshut castle ruin.",
+        "coordinates": { "lat": 49.9167, "lng": 7.0697 }
+      },
+      {
+        "name": "Calmont vineyard climb (Bremm)",
+        "type": "Steep vineyard trail",
+        "why": "Europe's steepest vineyard, with a via-ferrata-style climb and huge river views.",
+        "practicalNote": "Sturdy shoes and a head for heights needed; the easier loop avoids the hardest sections.",
+        "coordinates": { "lat": 50.0539, "lng": 7.1042 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Beilstein",
+        "type": "Tiny wine village",
+        "why": "A near-perfectly preserved miniature village known as the 'Sleeping Beauty of the Moselle'.",
+        "bestTime": "Weekday mornings, late spring",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 50.1014, "lng": 7.2350 }
+      },
+      {
+        "name": "Marienburg near Zell",
+        "type": "Viewpoint over the Moselle loop",
+        "why": "A former convent on a ridge with one of the best panoramas of the river's great bend.",
+        "bestTime": "Golden hour",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.0297, "lng": 7.1758 }
+      },
+      {
+        "name": "Traben-Trarbach Jugendstil quarter",
+        "type": "Art Nouveau town",
+        "why": "An elegant twin town full of Art Nouveau villas and old underground wine cellars.",
+        "bestTime": "Quiet weekday afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 49.9508, "lng": 7.1167 }
+      }
+    ],
+    "rainyDayOptions": ["Mosel-Wein-Museum and Vinothek in Bernkastel-Kues", "Sektkellerei or winery cellar tours with tasting in Cochem", "Underground City wine cellars tour in Traben-Trarbach", "A long Riesling tasting in a Straußwirtschaft wine tavern"],
+    "coordinates": { "lat": 50.1411, "lng": 7.1639 }
+  },
+  {
+    "id": "rhine-valley",
+    "name": "Upper Middle Rhine Valley",
+    "federalState": "Rhineland-Palatinate",
+    "region": "Rhine Gorge (Bingen / Rüdesheim to Koblenz)",
+    "destinationType": "nature",
+    "tagline": "A UNESCO river gorge stacked with castles and the Lorelei rock.",
+    "summary": "Between Bingen and Koblenz the Rhine carves a narrow gorge lined with more castles than almost anywhere on earth, terraced vineyards and the legendary Lorelei cliff. The classic way to take it in is from the deck of a slow river boat or the window of the riverside train. It is iconic, romantic and steeped in legend.",
+    "moodTags": ["Castles", "History", "Scenic train journey", "Old towns", "Romantic escape", "Must-see classics", "Villages"],
+    "bestFor": ["first-time visitors", "castle and river cruises", "romantic getaways", "rail scenery lovers"],
+    "avoidIf": ["you want untouched quiet nature", "you dislike crowds at peak season"],
+    "idealDays": [2, 3],
+    "startingCityFit": ["Frankfurt", "Cologne", "Düsseldorf"],
+    "publicTransportFriendlyScore": 82,
+    "familyFriendlyScore": 70,
+    "soloFriendlyScore": 68,
+    "hiddenGemScore": 38,
+    "mustSeeScore": 86,
+    "natureScore": 66,
+    "cultureScore": 76,
+    "historyScore": 88,
+    "cityVibeScore": 34,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "moderate",
+    "weatherSensitivity": 55,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Loreley%20Rhein.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Upper_Middle_Rhine_Valley"
+    },
+    "topPOIs": [
+      {
+        "name": "Lorelei rock",
+        "type": "River cliff / viewpoint",
+        "why": "The famous 132 m slate cliff where the Rhine is narrowest, wrapped in legend.",
+        "practicalNote": "Best seen from the boat below or the viewing plateau above St. Goarshausen.",
+        "coordinates": { "lat": 50.1392, "lng": 7.7294 }
+      },
+      {
+        "name": "Marksburg (Braubach)",
+        "type": "Medieval castle",
+        "why": "The only hilltop castle on the Middle Rhine never destroyed, beautifully complete inside.",
+        "practicalNote": "Guided tours only; a steep cobbled climb from Braubach. Wear good shoes.",
+        "coordinates": { "lat": 50.2756, "lng": 7.6486 }
+      },
+      {
+        "name": "Burg Rheinstein (Trechtingshausen)",
+        "type": "Romantic castle",
+        "why": "A storybook 19th-century restored castle perched dramatically over the river near Bingen.",
+        "practicalNote": "Short steep walk up; lovely terrace café with gorge views.",
+        "coordinates": { "lat": 49.9889, "lng": 7.8019 }
+      },
+      {
+        "name": "Bacharach",
+        "type": "Half-timbered wine town",
+        "why": "A perfectly preserved medieval town below the Stahleck castle, ringed by old walls.",
+        "practicalNote": "On the rail line and boat stops; walk the town wall for views. Stahleck is now a hostel.",
+        "coordinates": { "lat": 50.0561, "lng": 7.7706 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Pfalzgrafenstein (Kaub)",
+        "type": "River-island toll castle",
+        "why": "A ship-shaped white toll fortress sitting on its own island midstream, reached by a small ferry.",
+        "bestTime": "Late morning, spring or autumn",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 50.1011, "lng": 7.7656 }
+      },
+      {
+        "name": "Oberwesel town walls",
+        "type": "Medieval fortifications",
+        "why": "One of the most complete town walls on the Rhine, with sixteen towers to walk between.",
+        "bestTime": "Quiet weekday afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.1078, "lng": 7.7308 }
+      },
+      {
+        "name": "Niederwalddenkmal (Rüdesheim)",
+        "type": "Monument and viewpoint",
+        "why": "A giant Germania statue above the vineyards, reached by cable car with panoramic gorge views.",
+        "bestTime": "Late afternoon for the light on the river",
+        "crowdLevel": "busy",
+        "coordinates": { "lat": 49.9817, "lng": 7.8650 }
+      }
+    ],
+    "rainyDayOptions": ["Mittelrhein-Museum in Koblenz", "Romantik-themed castle interiors such as Marksburg and Rheinstein tours", "Asbach distillery and Siegfried's mechanical music museum in Rüdesheim", "Wine taverns and cafés in Bacharach or Boppard"],
+    "coordinates": { "lat": 50.1392, "lng": 7.7294 }
+  },
+  {
+    "id": "lake-constance",
+    "name": "Lake Constance",
+    "federalState": "Baden-Württemberg",
+    "region": "Bodensee (German shore: Konstanz, Meersburg, Lindau)",
+    "destinationType": "lake",
+    "tagline": "A vast lake where Germany, Austria and Switzerland nearly meet.",
+    "summary": "Lake Constance is a huge alpine-fed lake ringed by flower islands, medieval lakefront towns and orchards, with the Alps rising on the far shore. You can swim, cycle the shoreline, ferry between three countries and still be back for cake by the water. It blends easy nature with real culture and a soft southern light.",
+    "moodTags": ["Lakes", "Old towns", "Mountains", "Family-friendly", "History", "Romantic escape", "Must-see classics", "Scenic train journey"],
+    "bestFor": ["lake and island day trips", "easy cycling", "families", "first-time visitors", "couples"],
+    "avoidIf": ["you want budget travel in high summer", "you need true wilderness solitude"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Stuttgart", "Munich", "Freiburg"],
+    "publicTransportFriendlyScore": 80,
+    "familyFriendlyScore": 88,
+    "soloFriendlyScore": 70,
+    "hiddenGemScore": 36,
+    "mustSeeScore": 82,
+    "natureScore": 70,
+    "cultureScore": 78,
+    "historyScore": 74,
+    "cityVibeScore": 48,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 58,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "premium",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bodensee%20Meersburg.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Lake_Constance"
+    },
+    "topPOIs": [
+      {
+        "name": "Mainau Island",
+        "type": "Flower and garden island",
+        "why": "A subtropical garden island with a baroque palace, butterfly house and seasonal blooms.",
+        "practicalNote": "Reached by bridge near Konstanz or by ferry; allow most of a day, busiest midsummer.",
+        "coordinates": { "lat": 47.7050, "lng": 9.1956 }
+      },
+      {
+        "name": "Reichenau Island",
+        "type": "UNESCO monastic island",
+        "why": "A flat market-garden island with three Romanesque churches and a World Heritage abbey legacy.",
+        "practicalNote": "Connected by causeway; ideal by bike. Quieter than Mainau.",
+        "coordinates": { "lat": 47.6975, "lng": 9.0631 }
+      },
+      {
+        "name": "Meersburg old town and castle",
+        "type": "Lakefront medieval town",
+        "why": "A terraced wine town crowned by Germany's oldest inhabited castle, the Alte Burg.",
+        "practicalNote": "Car ferry links from Konstanz-Staad; steep lanes between upper and lower town.",
+        "coordinates": { "lat": 47.6944, "lng": 9.2719 }
+      },
+      {
+        "name": "Lindau island old town",
+        "type": "Harbour old town",
+        "why": "A pretty island town with a famous harbour entrance guarded by a lion statue and lighthouse.",
+        "practicalNote": "On the Bavarian eastern shore; walkable, with Alpine views across the water.",
+        "coordinates": { "lat": 47.5469, "lng": 9.6839 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Birnau pilgrimage church",
+        "type": "Baroque church",
+        "why": "A rococo church on a vineyard slope with a dreamlike interior and lake panorama.",
+        "bestTime": "Late afternoon, spring or autumn",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.7375, "lng": 9.2333 }
+      },
+      {
+        "name": "Sipplingen and the Bodanrück trails",
+        "type": "Lake-view hiking",
+        "why": "Quiet wooded ridges and viewpoints above the Überlinger See, away from the ferry crowds.",
+        "bestTime": "Clear mornings",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.8000, "lng": 9.1000 }
+      },
+      {
+        "name": "Wollmatinger Ried",
+        "type": "Nature reserve / wetland",
+        "why": "A protected reed and marsh shore near Konstanz, rich in birdlife and rarely visited.",
+        "bestTime": "Early morning, spring migration",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.6900, "lng": 9.1300 }
+      }
+    ],
+    "rainyDayOptions": ["Sea Life Konstanz aquarium", "Zeppelin Museum in Friedrichshafen", "Bodensee-Therme thermal baths in Konstanz or Überlingen", "Pfahlbauten lake-dwelling museum (partly covered) in Unteruhldingen"],
+    "coordinates": { "lat": 47.6500, "lng": 9.2000 }
+  }
+]

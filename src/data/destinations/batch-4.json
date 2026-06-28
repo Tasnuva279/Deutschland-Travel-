@@ -1,0 +1,680 @@
+[
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "federalState": "Berlin",
+    "region": "Berlin-Brandenburg",
+    "destinationType": "city",
+    "tagline": "A restless capital where every wall has a story to tell.",
+    "summary": "Berlin moves at its own pace, raw and creative, with grand boulevards beside graffiti-soaked side streets. It carries the weight of a divided century yet feels endlessly open to whoever shows up. Give it a few days and it stops feeling overwhelming and starts feeling like yours.",
+    "moodTags": ["Big city vibe", "History", "Museums", "Must-see classics", "Old towns"],
+    "bestFor": ["history lovers", "first-time visitors", "solo explorers", "nightlife and culture"],
+    "avoidIf": ["you want quiet nature", "you need everything walkable in one district"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Berlin", "Hamburg", "Dresden", "Leipzig"],
+    "publicTransportFriendlyScore": 96,
+    "familyFriendlyScore": 74,
+    "soloFriendlyScore": 92,
+    "hiddenGemScore": 30,
+    "mustSeeScore": 95,
+    "natureScore": 35,
+    "cultureScore": 95,
+    "historyScore": 98,
+    "cityVibeScore": 97,
+    "hikingDifficulty": "none",
+    "heightExposure": "low",
+    "weatherSensitivity": 35,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburger%20Tor%20abends.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Berlin"
+    },
+    "topPOIs": [
+      {
+        "name": "Brandenburg Gate",
+        "type": "Landmark",
+        "why": "The symbol of the city and of German reunification, framing Pariser Platz.",
+        "practicalNote": "Free to visit and busiest at midday; quietest just after sunrise.",
+        "coordinates": { "lat": 52.5163, "lng": 13.3777 }
+      },
+      {
+        "name": "Reichstag Building",
+        "type": "Government / Landmark",
+        "why": "The seat of the Bundestag with a glass dome offering a 360-degree city view.",
+        "practicalNote": "Free entry but you must register online in advance for the dome.",
+        "coordinates": { "lat": 52.5186, "lng": 13.3762 }
+      },
+      {
+        "name": "Museum Island (Museumsinsel)",
+        "type": "Museum complex",
+        "why": "Five world-class museums on one UNESCO island, including the Pergamon and Neues Museum.",
+        "practicalNote": "Buy a combined ticket; the Pergamon is partly closed for renovation, so check ahead.",
+        "coordinates": { "lat": 52.5169, "lng": 13.4019 }
+      },
+      {
+        "name": "East Side Gallery",
+        "type": "Open-air gallery / Wall",
+        "why": "The longest preserved stretch of the Berlin Wall, painted by artists from around the world.",
+        "practicalNote": "Free and open all day; best photographed in soft morning light along the Spree.",
+        "coordinates": { "lat": 52.5050, "lng": 13.4396 }
+      },
+      {
+        "name": "Memorial to the Murdered Jews of Europe",
+        "type": "Memorial",
+        "why": "A field of 2,711 concrete stelae that quietly overwhelms as you walk into it.",
+        "practicalNote": "Free; the underground information centre adds essential context.",
+        "coordinates": { "lat": 52.5139, "lng": 13.3789 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Teufelsberg",
+        "type": "Abandoned listening station / Hill",
+        "why": "A Cold War spy station on a rubble hill, now covered in vivid street art and big views.",
+        "bestTime": "Weekday afternoons for fewer people",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 52.4979, "lng": 13.2412 }
+      },
+      {
+        "name": "Tempelhofer Feld",
+        "type": "Former airport / Park",
+        "why": "A decommissioned airport turned into a vast open park where locals cycle and picnic on the old runways.",
+        "bestTime": "Late afternoon, especially at sunset",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 52.4730, "lng": 13.4017 }
+      },
+      {
+        "name": "Viktoriapark and the Kreuzberg waterfall",
+        "type": "Park / Viewpoint",
+        "why": "A leafy hillside park with a tumbling artificial waterfall and one of the city's best skyline views.",
+        "bestTime": "Spring and summer when the falls run",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 52.4880, "lng": 13.3786 }
+      },
+      {
+        "name": "Oberbaum Bridge at dusk",
+        "type": "Bridge / Landmark",
+        "why": "A double-deck brick bridge between Kreuzberg and Friedrichshain that glows over the Spree.",
+        "bestTime": "Blue hour",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 52.5018, "lng": 13.4456 }
+      }
+    ],
+    "rainyDayOptions": [
+      "Pergamonmuseum and the Neues Museum on Museum Island",
+      "DDR Museum for hands-on East German daily life",
+      "Liquidrom thermal spa near Anhalter Bahnhof",
+      "A long afternoon in a Prenzlauer Berg café"
+    ],
+    "coordinates": { "lat": 52.5200, "lng": 13.4050 }
+  },
+  {
+    "id": "potsdam",
+    "name": "Potsdam",
+    "federalState": "Brandenburg",
+    "region": "Berlin-Brandenburg",
+    "destinationType": "old-town",
+    "tagline": "Royal gardens and palaces a short train ride from the capital.",
+    "summary": "Potsdam is Berlin's elegant neighbour, all rococo palaces, sweeping parks and lakes that feel a world away from the city. Sanssouci alone could fill a day, but the Dutch Quarter and the film history give it more layers than expected. It is the easiest escape into beauty you will find near Berlin.",
+    "moodTags": ["Castles", "History", "Old towns", "Romantic escape", "Museums"],
+    "bestFor": ["day-trippers from Berlin", "couples", "palace and garden lovers", "slow culture days"],
+    "avoidIf": ["you want mountains or dramatic nature", "you dislike formal gardens"],
+    "idealDays": [1, 2],
+    "startingCityFit": ["Berlin"],
+    "publicTransportFriendlyScore": 90,
+    "familyFriendlyScore": 72,
+    "soloFriendlyScore": 80,
+    "hiddenGemScore": 48,
+    "mustSeeScore": 80,
+    "natureScore": 55,
+    "cultureScore": 88,
+    "historyScore": 92,
+    "cityVibeScore": 50,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 60,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanssouci%20Palace.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Potsdam"
+    },
+    "topPOIs": [
+      {
+        "name": "Sanssouci Palace",
+        "type": "Palace",
+        "why": "Frederick the Great's intimate rococo summer palace above its famous vineyard terraces.",
+        "practicalNote": "Timed tickets are limited; book online early, especially in summer.",
+        "coordinates": { "lat": 52.4044, "lng": 13.0386 }
+      },
+      {
+        "name": "Park Sanssouci",
+        "type": "Park / Gardens",
+        "why": "A vast landscaped park linking palaces, fountains and tree-lined avenues, perfect on foot or by bike.",
+        "practicalNote": "Free to enter; a voluntary contribution is requested. Allow at least half a day.",
+        "coordinates": { "lat": 52.4017, "lng": 13.0286 }
+      },
+      {
+        "name": "Dutch Quarter (Holländisches Viertel)",
+        "type": "Historic district",
+        "why": "Red-brick gabled houses built for Dutch craftsmen, now full of cafés and small shops.",
+        "practicalNote": "Best wandered slowly; lovely for lunch between palace visits.",
+        "coordinates": { "lat": 52.4017, "lng": 13.0625 }
+      },
+      {
+        "name": "Cecilienhof Palace",
+        "type": "Palace / History",
+        "why": "The Tudor-style country house where the 1945 Potsdam Conference reshaped postwar Europe.",
+        "practicalNote": "Set in the New Garden by the lake; combine with a Heiliger See walk.",
+        "coordinates": { "lat": 52.4186, "lng": 13.0703 }
+      },
+      {
+        "name": "New Palace (Neues Palais)",
+        "type": "Palace",
+        "why": "The grandest of the Potsdam palaces, built to show off Prussian power after the Seven Years' War.",
+        "practicalNote": "At the far west of the park; the walk there is part of the experience.",
+        "coordinates": { "lat": 52.4014, "lng": 13.0186 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Belvedere on the Pfingstberg",
+        "type": "Viewpoint / Palace",
+        "why": "A twin-towered hilltop belvedere with the best panorama over Potsdam and its lakes.",
+        "bestTime": "Late afternoon for the light over the water",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 52.4197, "lng": 13.0631 }
+      },
+      {
+        "name": "Russian Colony Alexandrowka",
+        "type": "Historic settlement",
+        "why": "Carved-timber Russian houses set among orchards, a quiet UNESCO-listed corner most visitors miss.",
+        "bestTime": "Spring blossom season",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 52.4106, "lng": 13.0561 }
+      },
+      {
+        "name": "Babelsberg Park",
+        "type": "Park / Gardens",
+        "why": "A wilder, hillier landscape park along the Havel, far quieter than Sanssouci.",
+        "bestTime": "Autumn for the colours",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 52.4083, "lng": 13.0944 }
+      },
+      {
+        "name": "Filmpark Babelsberg",
+        "type": "Film studio / Attraction",
+        "why": "Europe's oldest large film studio, with sets and shows from a century of German cinema.",
+        "bestTime": "Weekdays in season",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 52.3833, "lng": 13.1186 }
+      }
+    ],
+    "rainyDayOptions": [
+      "Guided interior tour of Sanssouci Palace",
+      "Museum Barberini for its impressionist and modern collections",
+      "Cecilienhof Palace and its Potsdam Conference rooms",
+      "A café afternoon in the Dutch Quarter"
+    ],
+    "coordinates": { "lat": 52.3906, "lng": 13.0645 }
+  },
+  {
+    "id": "dresden",
+    "name": "Dresden",
+    "federalState": "Saxony",
+    "region": "Elbe Valley, Saxony",
+    "destinationType": "old-town",
+    "tagline": "A baroque skyline reborn above the slow bend of the Elbe.",
+    "summary": "Dresden was flattened in 1945 and patiently rebuilt, and that story sits under everything you see. The Frauenkirche, the riverfront and the Zwinger make a baroque ensemble that few German cities match. It is grand and walkable, and the Neustadt across the river adds an easy, younger counterpoint.",
+    "moodTags": ["Old towns", "History", "Museums", "Must-see classics", "Romantic escape"],
+    "bestFor": ["art and architecture lovers", "first-time visitors", "couples", "culture-focused weekends"],
+    "avoidIf": ["you want mountains at the door", "you prefer modern over baroque"],
+    "idealDays": [2, 3],
+    "startingCityFit": ["Dresden", "Leipzig", "Berlin"],
+    "publicTransportFriendlyScore": 85,
+    "familyFriendlyScore": 72,
+    "soloFriendlyScore": 82,
+    "hiddenGemScore": 40,
+    "mustSeeScore": 86,
+    "natureScore": 40,
+    "cultureScore": 93,
+    "historyScore": 90,
+    "cityVibeScore": 72,
+    "hikingDifficulty": "none",
+    "heightExposure": "low",
+    "weatherSensitivity": 40,
+    "bestSeasons": ["spring", "summer", "autumn", "winter"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dresden%20Frauenkirche.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Dresden"
+    },
+    "topPOIs": [
+      {
+        "name": "Frauenkirche",
+        "type": "Church / Landmark",
+        "why": "The domed church rebuilt from rubble after reunification, now the heart of the old town.",
+        "practicalNote": "Free to enter for prayer; the dome climb needs a separate timed ticket.",
+        "coordinates": { "lat": 51.0519, "lng": 13.7414 }
+      },
+      {
+        "name": "Zwinger",
+        "type": "Palace / Museum complex",
+        "why": "A baroque palace with courtyards, fountains and the Old Masters gallery holding Raphael's Sistine Madonna.",
+        "practicalNote": "The courtyard is free; the museums inside are ticketed.",
+        "coordinates": { "lat": 51.0531, "lng": 13.7336 }
+      },
+      {
+        "name": "Brühl's Terrace",
+        "type": "Promenade / Viewpoint",
+        "why": "The 'Balcony of Europe', a riverside terrace looking out over the Elbe and the old town.",
+        "practicalNote": "Free and open all day; lovely at sunset with a coffee.",
+        "coordinates": { "lat": 51.0544, "lng": 13.7408 }
+      },
+      {
+        "name": "Semperoper",
+        "type": "Opera house",
+        "why": "One of Europe's most beautiful opera houses, facing the Theaterplatz.",
+        "practicalNote": "Book a daytime guided tour if you cannot get a performance ticket.",
+        "coordinates": { "lat": 51.0544, "lng": 13.7353 }
+      },
+      {
+        "name": "Green Vault (Grünes Gewölbe)",
+        "type": "Treasury / Museum",
+        "why": "The dazzling Saxon royal treasury inside the Residenzschloss, jewels and goldwork at their most extravagant.",
+        "practicalNote": "The Historic Green Vault uses timed entry; book the slot well ahead.",
+        "coordinates": { "lat": 51.0536, "lng": 13.7350 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Kunsthofpassage in the Neustadt",
+        "type": "Courtyards / Street art",
+        "why": "A series of themed courtyards including the famous 'singing' drainpipe wall that plays when it rains.",
+        "bestTime": "A light rain shower brings the courtyard to life",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.0703, "lng": 13.7556 }
+      },
+      {
+        "name": "Pfunds Molkerei",
+        "type": "Historic dairy shop",
+        "why": "Billed as the world's most beautiful dairy shop, lined floor to ceiling with hand-painted tiles.",
+        "bestTime": "Mid-morning before tour groups",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.0644, "lng": 13.7589 }
+      },
+      {
+        "name": "Loschwitz and the Blue Wonder bridge",
+        "type": "Suburb / Bridge",
+        "why": "A leafy riverside district reached by old funiculars, with the elegant steel Blue Wonder bridge.",
+        "bestTime": "Late afternoon",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.0556, "lng": 13.8089 }
+      },
+      {
+        "name": "Dresden Heath (Dresdner Heide)",
+        "type": "Forest",
+        "why": "A large mixed forest on the city's edge, an easy green escape from the baroque centre.",
+        "bestTime": "Autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.0900, "lng": 13.8000 }
+      }
+    ],
+    "rainyDayOptions": [
+      "Old Masters Picture Gallery in the Zwinger",
+      "Historic Green Vault treasury in the Residenzschloss",
+      "Deutsches Hygiene-Museum for a quirky take on the body and health",
+      "A coffee and Eierschecke cake in the Neustadt"
+    ],
+    "coordinates": { "lat": 51.0504, "lng": 13.7373 }
+  },
+  {
+    "id": "leipzig",
+    "name": "Leipzig",
+    "federalState": "Saxony",
+    "region": "Leipzig Bay, Saxony",
+    "destinationType": "city",
+    "tagline": "Bach, books and bold reinvention in Saxony's creative city.",
+    "summary": "Leipzig wears its history lightly, from Bach's church to the peaceful 1989 protests that helped end a divided Germany. Today old cotton mills are galleries and the old town hums with cafés and music. It is unpretentious, affordable and quietly one of the most likeable cities in the east.",
+    "moodTags": ["Big city vibe", "History", "Museums", "Old towns", "Hidden gems"],
+    "bestFor": ["music and culture lovers", "solo explorers", "creative city weekends", "budget-conscious travellers"],
+    "avoidIf": ["you want famous bucket-list sights", "you came for mountains or coast"],
+    "idealDays": [2, 3],
+    "startingCityFit": ["Leipzig", "Dresden", "Berlin"],
+    "publicTransportFriendlyScore": 88,
+    "familyFriendlyScore": 74,
+    "soloFriendlyScore": 86,
+    "hiddenGemScore": 58,
+    "mustSeeScore": 68,
+    "natureScore": 45,
+    "cultureScore": 90,
+    "historyScore": 85,
+    "cityVibeScore": 82,
+    "hikingDifficulty": "none",
+    "heightExposure": "low",
+    "weatherSensitivity": 35,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leipzig%20Altes%20Rathaus.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Leipzig"
+    },
+    "topPOIs": [
+      {
+        "name": "St. Thomas Church (Thomaskirche)",
+        "type": "Church / Music history",
+        "why": "Where Johann Sebastian Bach worked for 27 years and is now buried; the boys' choir still sings here.",
+        "practicalNote": "Free to enter; check the schedule for the Friday and Saturday motets.",
+        "coordinates": { "lat": 51.3389, "lng": 12.3719 }
+      },
+      {
+        "name": "St. Nicholas Church (Nikolaikirche)",
+        "type": "Church / History",
+        "why": "The starting point of the Monday peace prayers and protests that helped bring down the Wall.",
+        "practicalNote": "Free; look for the single column in the square outside that marks the protests.",
+        "coordinates": { "lat": 51.3397, "lng": 12.3789 }
+      },
+      {
+        "name": "Monument to the Battle of the Nations",
+        "type": "Monument",
+        "why": "A colossal granite memorial to the 1813 defeat of Napoleon, one of Europe's largest monuments.",
+        "practicalNote": "Climb to the top for a wide view; a tram ride from the centre.",
+        "coordinates": { "lat": 51.3122, "lng": 12.4131 }
+      },
+      {
+        "name": "Spinnerei (Baumwollspinnerei)",
+        "type": "Arts complex",
+        "why": "A former cotton mill turned into galleries and studios, the home of the New Leipzig School.",
+        "practicalNote": "Galleries cluster their openings; check which are open before you go.",
+        "coordinates": { "lat": 51.3275, "lng": 12.3219 }
+      },
+      {
+        "name": "Market Square and the Old Town Hall",
+        "type": "Square / Landmark",
+        "why": "The Renaissance Altes Rathaus anchors a lively square that has been the city's centre for centuries.",
+        "practicalNote": "The city history museum inside is worth a look on a grey day.",
+        "coordinates": { "lat": 51.3406, "lng": 12.3750 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Karl-Heine-Kanal in Plagwitz",
+        "type": "Canal / District",
+        "why": "Old industrial canals lined with cafés and street art, best seen by kayak or canal cruise.",
+        "bestTime": "Summer afternoons",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.3344, "lng": 12.3450 }
+      },
+      {
+        "name": "Auerbachs Keller",
+        "type": "Historic restaurant",
+        "why": "The cellar tavern made famous by Goethe's Faust, hidden inside the Mädler Passage arcade.",
+        "bestTime": "Evening for dinner",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.3403, "lng": 12.3753 }
+      },
+      {
+        "name": "Cospudener See",
+        "type": "Lake",
+        "why": "A former open-cast mine flooded into a clean lake with beaches, an easy bike ride from the centre.",
+        "bestTime": "Warm summer days",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.2789, "lng": 12.3372 }
+      },
+      {
+        "name": "Auwald floodplain forest",
+        "type": "Forest",
+        "why": "A rare riverine forest that threads right through the city, full of birds and quiet trails.",
+        "bestTime": "Spring",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.3275, "lng": 12.3500 }
+      }
+    ],
+    "rainyDayOptions": [
+      "Museum of Fine Arts (Museum der bildenden Künste)",
+      "Bach Museum opposite the Thomaskirche",
+      "Forum of Contemporary History on the GDR and reunification",
+      "A long coffee in a Karli district café"
+    ],
+    "coordinates": { "lat": 51.3397, "lng": 12.3731 }
+  },
+  {
+    "id": "munich",
+    "name": "Munich",
+    "federalState": "Bavaria",
+    "region": "Upper Bavaria",
+    "destinationType": "city",
+    "tagline": "Beer gardens, baroque grandeur and the Alps on the horizon.",
+    "summary": "Munich balances big-city polish with an easygoing Bavarian warmth that surprises first-time visitors. You can spend a morning in world-class museums and an afternoon under chestnut trees in a beer garden. The Alps are close, the parks are huge, and the city wears its traditions without taking itself too seriously.",
+    "moodTags": ["Big city vibe", "Museums", "History", "Must-see classics", "Family-friendly"],
+    "bestFor": ["first-time visitors", "families", "culture and beer-garden days", "Alps gateway trips"],
+    "avoidIf": ["you are on a tight budget", "you want a small quiet town"],
+    "idealDays": [3, 4],
+    "startingCityFit": ["Munich", "Nuremberg", "Stuttgart"],
+    "publicTransportFriendlyScore": 94,
+    "familyFriendlyScore": 86,
+    "soloFriendlyScore": 84,
+    "hiddenGemScore": 28,
+    "mustSeeScore": 92,
+    "natureScore": 50,
+    "cultureScore": 92,
+    "historyScore": 85,
+    "cityVibeScore": 90,
+    "hikingDifficulty": "none",
+    "heightExposure": "low",
+    "weatherSensitivity": 40,
+    "bestSeasons": ["spring", "summer", "autumn", "winter"],
+    "estimatedBudget": "premium",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marienplatz%20Munich.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:M%C3%BCnchen"
+    },
+    "topPOIs": [
+      {
+        "name": "Marienplatz and the New Town Hall",
+        "type": "Square / Landmark",
+        "why": "The central square where the Glockenspiel chimes and the neo-Gothic Rathaus towers overhead.",
+        "practicalNote": "Catch the Glockenspiel show at 11am and 12pm; climb the tower for the view.",
+        "coordinates": { "lat": 48.1374, "lng": 11.5755 }
+      },
+      {
+        "name": "English Garden (Englischer Garten)",
+        "type": "Park",
+        "why": "One of the world's largest city parks, with beer gardens and surfers riding a standing wave on the Eisbach.",
+        "practicalNote": "Free; the Eisbach surfers near the Haus der Kunst are a guaranteed crowd-pleaser.",
+        "coordinates": { "lat": 48.1642, "lng": 11.6056 }
+      },
+      {
+        "name": "Nymphenburg Palace",
+        "type": "Palace / Gardens",
+        "why": "The vast baroque summer palace of the Bavarian kings, set in formal gardens and lakes.",
+        "practicalNote": "Allow time for the park; reachable by tram from the centre.",
+        "coordinates": { "lat": 48.1583, "lng": 11.5031 }
+      },
+      {
+        "name": "Viktualienmarkt",
+        "type": "Market",
+        "why": "A daily food market with its own maypole and beer garden, the tasty heart of the old town.",
+        "practicalNote": "Closed Sundays; great for a casual lunch among the stalls.",
+        "coordinates": { "lat": 48.1351, "lng": 11.5761 }
+      },
+      {
+        "name": "Deutsches Museum",
+        "type": "Museum",
+        "why": "One of the largest science and technology museums in the world, with hands-on exhibits for all ages.",
+        "practicalNote": "Easily a half-day; on an island in the Isar, ideal for a rainy day.",
+        "coordinates": { "lat": 48.1300, "lng": 11.5836 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Asamkirche",
+        "type": "Church",
+        "why": "A tiny, almost overwhelming baroque church squeezed between houses, built by the Asam brothers.",
+        "bestTime": "Quiet mornings",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 48.1353, "lng": 11.5694 }
+      },
+      {
+        "name": "Flaucher on the Isar",
+        "type": "River beach",
+        "why": "Gravel banks and shallow rapids where locals barbecue and swim on hot days, a wild riverside escape in the city.",
+        "bestTime": "Summer afternoons",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 48.1083, "lng": 11.5497 }
+      },
+      {
+        "name": "Olympiapark and its tower",
+        "type": "Park / Viewpoint",
+        "why": "The sweeping 1972 Olympic grounds with a hilltop view and the tent-like roof architecture.",
+        "bestTime": "Sunset from the hill",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 48.1731, "lng": 11.5519 }
+      },
+      {
+        "name": "Schwabing back streets",
+        "type": "District",
+        "why": "The old bohemian quarter of Jugendstil facades, leafy squares and unhurried cafés.",
+        "bestTime": "Late morning",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 48.1611, "lng": 11.5861 }
+      }
+    ],
+    "rainyDayOptions": [
+      "Deutsches Museum on the Isar island",
+      "Alte Pinakothek for old master paintings",
+      "BMW Museum and BMW Welt by the Olympiapark",
+      "A long lunch in a Viktualienmarkt beer hall"
+    ],
+    "coordinates": { "lat": 48.1351, "lng": 11.5820 }
+  },
+  {
+    "id": "nuremberg",
+    "name": "Nuremberg",
+    "federalState": "Bavaria",
+    "region": "Middle Franconia",
+    "destinationType": "old-town",
+    "tagline": "A walled medieval city that faces its history head on.",
+    "summary": "Nuremberg packs an enormous amount into its city walls, from Dürer's house and the imperial castle to the sobering sites of the Nazi era and the postwar trials. The old town is compact and walkable, the gingerbread and bratwurst are local institutions, and the Christmas market is among the most famous in the world. Few cities hold the beautiful and the difficult so close together.",
+    "moodTags": ["Old towns", "History", "Castles", "Museums", "Must-see classics"],
+    "bestFor": ["history lovers", "first-time visitors", "families", "Christmas-market trips"],
+    "avoidIf": ["you want a big modern metropolis", "you came mainly for nature"],
+    "idealDays": [2, 3],
+    "startingCityFit": ["Nuremberg", "Munich", "Frankfurt"],
+    "publicTransportFriendlyScore": 87,
+    "familyFriendlyScore": 82,
+    "soloFriendlyScore": 80,
+    "hiddenGemScore": 42,
+    "mustSeeScore": 80,
+    "natureScore": 35,
+    "cultureScore": 86,
+    "historyScore": 94,
+    "cityVibeScore": 68,
+    "hikingDifficulty": "none",
+    "heightExposure": "low",
+    "weatherSensitivity": 40,
+    "bestSeasons": ["spring", "summer", "autumn", "winter"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%BCrnberg%20Kaiserburg.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:N%C3%BCrnberg"
+    },
+    "topPOIs": [
+      {
+        "name": "Imperial Castle (Kaiserburg)",
+        "type": "Castle",
+        "why": "The hilltop castle of the Holy Roman emperors, with sweeping views over the red rooftops.",
+        "practicalNote": "Ticketed for the interiors; the Sinwell Tower view is worth the climb.",
+        "coordinates": { "lat": 49.4577, "lng": 11.0764 }
+      },
+      {
+        "name": "Albrecht Dürer's House",
+        "type": "Historic house / Museum",
+        "why": "The half-timbered home where the Renaissance master lived and worked for two decades.",
+        "practicalNote": "Small and atmospheric; the live printmaking demonstrations are a highlight.",
+        "coordinates": { "lat": 49.4567, "lng": 11.0747 }
+      },
+      {
+        "name": "Documentation Centre at the Nazi Party Rally Grounds",
+        "type": "Museum / Memorial",
+        "why": "A powerful museum inside the unfinished Congress Hall, confronting the city's role in Nazi propaganda.",
+        "practicalNote": "Allow two hours; reachable by tram from the centre.",
+        "coordinates": { "lat": 49.4319, "lng": 11.1131 }
+      },
+      {
+        "name": "Memorium Nuremberg Trials",
+        "type": "Museum / Historic courtroom",
+        "why": "Courtroom 600, where the postwar trials of Nazi leaders established a new kind of international justice.",
+        "practicalNote": "Still an active courthouse, so the courtroom may close for hearings; check ahead.",
+        "coordinates": { "lat": 49.4533, "lng": 11.0497 }
+      },
+      {
+        "name": "Hauptmarkt and the Beautiful Fountain",
+        "type": "Square / Landmark",
+        "why": "The main market square with the gilded Schöner Brunnen and the gabled Frauenkirche church.",
+        "practicalNote": "The Christkindlesmarkt fills this square through Advent; spin the fountain's brass ring for luck.",
+        "coordinates": { "lat": 49.4542, "lng": 11.0775 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Henkersteg (Hangman's Bridge)",
+        "type": "Bridge / Old town",
+        "why": "A covered timber footbridge over the Pegnitz, one of the most photogenic corners of the old town.",
+        "bestTime": "Golden hour",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 49.4528, "lng": 11.0719 }
+      },
+      {
+        "name": "Historic Rock-Cut Cellars (Felsengänge)",
+        "type": "Underground tunnels",
+        "why": "A maze of medieval sandstone cellars beneath the old town that doubled as wartime shelters.",
+        "bestTime": "Any time, by guided tour only",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 49.4561, "lng": 11.0786 }
+      },
+      {
+        "name": "St. John's Cemetery (Johannisfriedhof)",
+        "type": "Historic cemetery",
+        "why": "A serene rose-filled churchyard where Dürer and many old Nuremberg families are buried.",
+        "bestTime": "Late spring when the roses bloom",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 49.4583, "lng": 11.0586 }
+      },
+      {
+        "name": "Wöhrder See",
+        "type": "Lake",
+        "why": "A green lake on the edge of the old town with paths and a small beach for an easy break from sightseeing.",
+        "bestTime": "Warm afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 49.4517, "lng": 11.1019 }
+      }
+    ],
+    "rainyDayOptions": [
+      "Germanisches Nationalmuseum, the largest museum of German culture",
+      "Documentation Centre at the former rally grounds",
+      "DB Museum for German railway history",
+      "A warm Drei im Weckla bratwurst snack in an old-town tavern"
+    ],
+    "coordinates": { "lat": 49.4521, "lng": 11.0767 }
+  }
+]

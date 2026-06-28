@@ -1,0 +1,650 @@
+[
+  {
+    "id": "saxon-switzerland",
+    "name": "Saxon Switzerland",
+    "federalState": "Saxony",
+    "region": "Elbe Sandstone Mountains",
+    "destinationType": "nature",
+    "tagline": "Sandstone towers rising straight out of the Elbe valley.",
+    "summary": "Saxon Switzerland is a maze of weathered sandstone pillars, deep gorges and beech forest, all folded along a bend in the Elbe. The Bastei bridge gets the postcards, but the quiet trails behind it are where the place really breathes. It is close enough to Dresden for a day trip, yet wild enough to feel far from everything.",
+    "moodTags": ["Mountains", "Forest", "Hiking", "Quiet nature", "Hidden gems", "Scenic train journey"],
+    "bestFor": ["serious hikers", "photographers", "slow nature resets", "day trips from Dresden"],
+    "avoidIf": ["you need step-free access everywhere", "you dislike steep stairs and climbs"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Dresden", "Leipzig", "Berlin"],
+    "publicTransportFriendlyScore": 68,
+    "familyFriendlyScore": 60,
+    "soloFriendlyScore": 78,
+    "hiddenGemScore": 62,
+    "mustSeeScore": 74,
+    "natureScore": 92,
+    "cultureScore": 35,
+    "historyScore": 45,
+    "cityVibeScore": 15,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "high",
+    "weatherSensitivity": 72,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastei_2008.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Saxon_Switzerland"
+    },
+    "topPOIs": [
+      {
+        "name": "Bastei Bridge",
+        "type": "Viewpoint",
+        "why": "The iconic sandstone bridge linking pinnacles 190m above the Elbe.",
+        "practicalNote": "Arrive before 9am or after 5pm in summer to avoid crowds.",
+        "coordinates": { "lat": 50.9614, "lng": 14.0742 }
+      },
+      {
+        "name": "Königstein Fortress",
+        "type": "Fortress",
+        "why": "One of Europe's largest hilltop fortresses, with sweeping valley views.",
+        "practicalNote": "A funicular helps with the steep approach; budget two hours.",
+        "coordinates": { "lat": 50.9192, "lng": 14.0570 }
+      },
+      {
+        "name": "Lilienstein",
+        "type": "Mesa peak",
+        "why": "The free-standing table mountain that defines the valley skyline.",
+        "practicalNote": "The summit climb takes about 45 minutes with some ladders.",
+        "coordinates": { "lat": 50.9300, "lng": 14.0900 }
+      },
+      {
+        "name": "Schrammsteine",
+        "type": "Rock formation",
+        "why": "A jagged ridge with a panorama trail through narrow rock gaps.",
+        "practicalNote": "Not for those uneasy with heights or metal step ladders.",
+        "coordinates": { "lat": 50.9183, "lng": 14.1719 }
+      },
+      {
+        "name": "Kirnitzschtal Tram",
+        "type": "Historic tram",
+        "why": "A 1898 electric tram running through the forested Kirnitzsch valley.",
+        "practicalNote": "Runs seasonally; check timetables before relying on it.",
+        "coordinates": { "lat": 50.9239, "lng": 14.2350 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Kuhstall",
+        "type": "Rock arch",
+        "why": "A huge natural rock gate with a hidden stairway to a viewpoint.",
+        "bestTime": "Weekday mornings",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 50.9181, "lng": 14.2628 }
+      },
+      {
+        "name": "Affensteine",
+        "type": "Rock labyrinth",
+        "why": "Wild, quiet sandstone formations loved by climbers, far from tour buses.",
+        "bestTime": "Late spring",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.9111, "lng": 14.1958 }
+      },
+      {
+        "name": "Schwedenlöcher",
+        "type": "Gorge trail",
+        "why": "A cool, mossy ravine of stone steps descending from the Bastei.",
+        "bestTime": "Hot summer days",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 50.9633, "lng": 14.0822 }
+      },
+      {
+        "name": "Pfaffenstein",
+        "type": "Table mountain",
+        "why": "A quieter mesa with the slim Barbarine rock needle and a small café on top.",
+        "bestTime": "Autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.9072, "lng": 14.0167 }
+      }
+    ],
+    "rainyDayOptions": ["Festung Königstein indoor exhibitions", "Toskana Therme Bad Schandau", "National park visitor centre in Bad Schandau", "A long café stop in Stadt Wehlen"],
+    "coordinates": { "lat": 50.9200, "lng": 14.1000 }
+  },
+  {
+    "id": "black-forest",
+    "name": "Black Forest",
+    "federalState": "Baden-Württemberg",
+    "region": "Southern Black Forest",
+    "destinationType": "nature",
+    "tagline": "Dark fir slopes, cuckoo clocks and slow valley life.",
+    "summary": "The Black Forest is exactly as the name promises: dense, dark conifer hills folding down to clear lakes and tidy farmhouses with deep hanging roofs. It rewards a slow pace, with spa towns, gentle hikes and a serious cake habit. Come for the quiet, stay for the way the light cuts through the trees.",
+    "moodTags": ["Forest", "Mountains", "Lakes", "Hiking", "Villages", "Scenic train journey", "Quiet nature", "Must-see classics"],
+    "bestFor": ["slow nature resets", "couples", "first-time visitors", "spa and wellness lovers"],
+    "avoidIf": ["you want big-city nightlife", "you have no car for remote valleys"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Freiburg", "Stuttgart", "Frankfurt"],
+    "publicTransportFriendlyScore": 62,
+    "familyFriendlyScore": 80,
+    "soloFriendlyScore": 70,
+    "hiddenGemScore": 45,
+    "mustSeeScore": 82,
+    "natureScore": 88,
+    "cultureScore": 58,
+    "historyScore": 55,
+    "cityVibeScore": 30,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "moderate",
+    "weatherSensitivity": 65,
+    "bestSeasons": ["spring", "summer", "autumn", "winter"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarzwald_Panorama.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Black_Forest"
+    },
+    "topPOIs": [
+      {
+        "name": "Triberg Waterfalls",
+        "type": "Waterfall",
+        "why": "Germany's most famous cascades, dropping 163m through mossy forest.",
+        "practicalNote": "Paid entry; combine with the giant cuckoo clocks in town.",
+        "coordinates": { "lat": 48.1336, "lng": 8.2306 }
+      },
+      {
+        "name": "Feldberg",
+        "type": "Mountain",
+        "why": "The highest summit in the range at 1493m, with chairlift and panorama trail.",
+        "practicalNote": "A cable car saves the climb; weather changes fast up top.",
+        "coordinates": { "lat": 47.8736, "lng": 8.0042 }
+      },
+      {
+        "name": "Titisee",
+        "type": "Lake",
+        "why": "A glacial lake ringed by forest, ideal for a paddle boat and a stroll.",
+        "practicalNote": "Very busy in summer; mornings are calmer.",
+        "coordinates": { "lat": 47.9000, "lng": 8.1500 }
+      },
+      {
+        "name": "Schwarzwaldhochstrasse",
+        "type": "Scenic road",
+        "why": "A ridge-top drive between Baden-Baden and Freudenstadt with constant views.",
+        "practicalNote": "Best by car or motorbike; several easy walks branch off it.",
+        "coordinates": { "lat": 48.5833, "lng": 8.2333 }
+      },
+      {
+        "name": "Freiburg Old Town",
+        "type": "Old town",
+        "why": "A sunny university city with a Gothic minster and little water channels in the streets.",
+        "practicalNote": "Great rail base; the minster tower climb is worth the steps.",
+        "coordinates": { "lat": 47.9947, "lng": 7.8526 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Mummelsee",
+        "type": "Mountain lake",
+        "why": "A small, dark legend-soaked lake high on the scenic road.",
+        "bestTime": "Early autumn",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 48.5972, "lng": 8.2056 }
+      },
+      {
+        "name": "Wutachschlucht",
+        "type": "Gorge",
+        "why": "A wild, riverside canyon trail that few short-trip visitors reach.",
+        "bestTime": "Late spring",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.8333, "lng": 8.3500 }
+      },
+      {
+        "name": "Schiltach",
+        "type": "Half-timbered village",
+        "why": "A near-perfect timber-frame town in a quiet river fork.",
+        "bestTime": "Weekday afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 48.2889, "lng": 8.3431 }
+      },
+      {
+        "name": "Allerheiligen Waterfalls",
+        "type": "Waterfall",
+        "why": "A series of cascades beside a ruined monastery, quieter than Triberg.",
+        "bestTime": "After rain",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 48.5500, "lng": 8.2069 }
+      }
+    ],
+    "rainyDayOptions": ["German Clock Museum in Furtwangen", "Caracalla Therme spa in Baden-Baden", "Augustinermuseum in Freiburg", "A Schwarzwälder Kirschtorte and coffee in Triberg"],
+    "coordinates": { "lat": 48.2700, "lng": 8.2000 }
+  },
+  {
+    "id": "harz",
+    "name": "Harz",
+    "federalState": "Saxony-Anhalt",
+    "region": "Upper Harz",
+    "destinationType": "nature",
+    "tagline": "Misty witch-haunted hills and a steam train to the summit.",
+    "summary": "The Harz is northern Germany's only real mountain range, a moody mix of spruce forest, old mining towns and folklore about witches gathering on the Brocken. A narrow-gauge steam railway still puffs to the highest peak, and half-timbered Quedlinburg sits below as a UNESCO time capsule. It feels older and stranger than the polished south.",
+    "moodTags": ["Mountains", "Forest", "Old towns", "History", "Scenic train journey", "Hiking", "Hidden gems"],
+    "bestFor": ["families", "slow nature resets", "steam-train fans", "history lovers"],
+    "avoidIf": ["you expect alpine drama", "you want reliably sunny weather"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Hannover", "Leipzig", "Bremen", "Berlin"],
+    "publicTransportFriendlyScore": 58,
+    "familyFriendlyScore": 82,
+    "soloFriendlyScore": 65,
+    "hiddenGemScore": 60,
+    "mustSeeScore": 64,
+    "natureScore": 80,
+    "cultureScore": 60,
+    "historyScore": 78,
+    "cityVibeScore": 22,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "moderate",
+    "weatherSensitivity": 70,
+    "bestSeasons": ["spring", "summer", "autumn", "winter"],
+    "estimatedBudget": "low",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brocken_Harz.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Harz"
+    },
+    "topPOIs": [
+      {
+        "name": "Brocken",
+        "type": "Mountain summit",
+        "why": "The 1141m peak of legend, often wrapped in cloud, reachable by steam train.",
+        "practicalNote": "It is windy and cold up top even in summer; bring a layer.",
+        "coordinates": { "lat": 51.7991, "lng": 10.6156 }
+      },
+      {
+        "name": "Harzer Schmalspurbahnen (Brockenbahn)",
+        "type": "Steam railway",
+        "why": "A historic narrow-gauge steam line climbing through forest to the Brocken.",
+        "practicalNote": "Book ahead in peak season; the Wernigerode departure is most scenic.",
+        "coordinates": { "lat": 51.8350, "lng": 10.7860 }
+      },
+      {
+        "name": "Quedlinburg Old Town",
+        "type": "Old town",
+        "why": "A UNESCO town of over 1300 half-timbered houses and a hilltop abbey.",
+        "practicalNote": "Cobbles everywhere; comfortable shoes matter.",
+        "coordinates": { "lat": 51.7861, "lng": 11.1417 }
+      },
+      {
+        "name": "Wernigerode Castle",
+        "type": "Castle",
+        "why": "A romantic 19th-century castle above a colourful timber-frame town.",
+        "practicalNote": "A small road train carries those who skip the uphill walk.",
+        "coordinates": { "lat": 51.8331, "lng": 10.7889 }
+      },
+      {
+        "name": "Rappbode Dam and Suspension Bridge",
+        "type": "Adventure landmark",
+        "why": "Germany's tallest dam with one of the world's longest pedestrian suspension bridges.",
+        "practicalNote": "Skip the bridge if heights bother you; the dam view is free.",
+        "coordinates": { "lat": 51.7414, "lng": 10.8908 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Rosstrappe",
+        "type": "Cliff viewpoint",
+        "why": "A dramatic granite ledge over the Bode valley, tied to old Saxon legend.",
+        "bestTime": "Clear autumn mornings",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.7236, "lng": 11.0319 }
+      },
+      {
+        "name": "Bodetal Gorge",
+        "type": "Gorge trail",
+        "why": "A craggy riverside hike between Thale and Treseburg, the wildest in the Harz.",
+        "bestTime": "Late spring",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 51.7300, "lng": 11.0000 }
+      },
+      {
+        "name": "Stolberg",
+        "type": "Half-timbered village",
+        "why": "A sleepy, unspoiled timber-frame town deep in the southern Harz.",
+        "bestTime": "Weekdays",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.5722, "lng": 10.9542 }
+      },
+      {
+        "name": "Rammelsberg Mine",
+        "type": "Mining museum",
+        "why": "A UNESCO former ore mine you can tour underground near Goslar.",
+        "bestTime": "Any rainy day",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 51.8889, "lng": 10.4275 }
+      }
+    ],
+    "rainyDayOptions": ["Rammelsberg Mine underground tour near Goslar", "Harzmuseum in Wernigerode", "Lyonel Feininger Gallery in Quedlinburg", "A coffee and Baumkuchen in a Quedlinburg café"],
+    "coordinates": { "lat": 51.7500, "lng": 10.6500 }
+  },
+  {
+    "id": "berchtesgaden",
+    "name": "Berchtesgaden",
+    "federalState": "Bavaria",
+    "region": "Berchtesgaden Alps",
+    "destinationType": "alps",
+    "tagline": "An emerald fjord lake under sheer alpine walls.",
+    "summary": "Berchtesgaden tucks into the far southeast corner of Bavaria, where the Watzmann massif drops almost vertically into the still green water of the Königssee. It pairs raw alpine scale with dark 20th-century history at the Eagle's Nest and the Documentation Centre. Few places in Germany feel this big and this quiet at the same time.",
+    "moodTags": ["Mountains", "Lakes", "Hiking", "History", "Romantic escape", "Quiet nature", "Must-see classics"],
+    "bestFor": ["nature awe seekers", "couples", "hikers", "photographers"],
+    "avoidIf": ["you need step-free access everywhere", "you dislike narrow mountain roads"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Munich", "Nuremberg"],
+    "publicTransportFriendlyScore": 55,
+    "familyFriendlyScore": 72,
+    "soloFriendlyScore": 68,
+    "hiddenGemScore": 40,
+    "mustSeeScore": 90,
+    "natureScore": 95,
+    "cultureScore": 45,
+    "historyScore": 70,
+    "cityVibeScore": 18,
+    "hikingDifficulty": "hard",
+    "heightExposure": "high",
+    "weatherSensitivity": 75,
+    "bestSeasons": ["summer", "autumn", "winter"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Koenigssee.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Berchtesgaden"
+    },
+    "topPOIs": [
+      {
+        "name": "Königssee",
+        "type": "Lake",
+        "why": "A deep, mirror-still fjord lake reached only by quiet electric boats.",
+        "practicalNote": "Take the boat to St. Bartholomä; the trumpet echo stop is a tradition.",
+        "coordinates": { "lat": 47.5497, "lng": 12.9881 }
+      },
+      {
+        "name": "Eagle's Nest (Kehlsteinhaus)",
+        "type": "Historic site",
+        "why": "A mountaintop building above Obersalzberg with vast panoramic views.",
+        "practicalNote": "Access by special bus and brass elevator; closed in winter.",
+        "coordinates": { "lat": 47.6114, "lng": 13.0408 }
+      },
+      {
+        "name": "Documentation Centre Obersalzberg",
+        "type": "History museum",
+        "why": "A sober museum on the Nazi-era history of the mountain retreat.",
+        "practicalNote": "Allow at least 90 minutes; not suited to young children.",
+        "coordinates": { "lat": 47.6306, "lng": 13.0431 }
+      },
+      {
+        "name": "Salt Mine Berchtesgaden",
+        "type": "Salt mine",
+        "why": "A working historic mine you tour by miner's train and underground slides.",
+        "practicalNote": "A reliable rainy-day option; book a time slot online.",
+        "coordinates": { "lat": 47.6406, "lng": 13.0072 }
+      },
+      {
+        "name": "Jenner Mountain",
+        "type": "Cable car",
+        "why": "A modern cable car to a ridge with views over the whole Königssee.",
+        "practicalNote": "A short, exposed walk leads to the best summit viewpoint.",
+        "coordinates": { "lat": 47.5806, "lng": 12.9806 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Obersee and Röthbach Falls",
+        "type": "Lake and waterfall",
+        "why": "A second, smaller lake beyond the Königssee with Germany's highest waterfall above it.",
+        "bestTime": "Early morning boat",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.5036, "lng": 12.9911 }
+      },
+      {
+        "name": "Wimbachklamm",
+        "type": "Gorge",
+        "why": "A short, dripping ravine walk that most Königssee day-trippers skip.",
+        "bestTime": "Late spring",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.5878, "lng": 12.9419 }
+      },
+      {
+        "name": "Hintersee and Zauberwald",
+        "type": "Lake and forest",
+        "why": "A painters' lake and mossy boulder forest, calm even in high season.",
+        "bestTime": "Golden hour",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.6231, "lng": 12.8589 }
+      },
+      {
+        "name": "Maria Gern",
+        "type": "Pilgrimage church",
+        "why": "A photogenic onion-domed church with the Untersberg as backdrop.",
+        "bestTime": "Soft morning light",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.6444, "lng": 13.0072 }
+      }
+    ],
+    "rainyDayOptions": ["Salt Mine Berchtesgaden underground tour", "Documentation Centre Obersalzberg", "Heimatmuseum Schloss Adelsheim", "A cosy café in Berchtesgaden old town"],
+    "coordinates": { "lat": 47.6306, "lng": 13.0044 }
+  },
+  {
+    "id": "bavarian-alps",
+    "name": "Bavarian Alps",
+    "federalState": "Bavaria",
+    "region": "Garmisch-Partenkirchen and Zugspitze",
+    "destinationType": "alps",
+    "tagline": "Germany's rooftop, with cogwheel trains to the highest peak.",
+    "summary": "Around Garmisch-Partenkirchen the German Alps reach their highest point on the Zugspitze, where a cogwheel train and cable car carry you to 2962m and a glacier that still holds snow in summer. Below, painted Lüftlmalerei houses, gorge walks and meadow trails fill the valley. It is the most accessible way to feel genuinely high in Germany.",
+    "moodTags": ["Mountains", "Hiking", "Scenic train journey", "Lakes", "Castles", "Must-see classics", "Family-friendly"],
+    "bestFor": ["first-time visitors", "mountain views without the climb", "families", "winter sports fans"],
+    "avoidIf": ["you want to avoid crowds at the headline sights", "you are on a tight budget"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Munich", "Nuremberg", "Stuttgart"],
+    "publicTransportFriendlyScore": 78,
+    "familyFriendlyScore": 80,
+    "soloFriendlyScore": 70,
+    "hiddenGemScore": 32,
+    "mustSeeScore": 92,
+    "natureScore": 92,
+    "cultureScore": 50,
+    "historyScore": 50,
+    "cityVibeScore": 35,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "high",
+    "weatherSensitivity": 78,
+    "bestSeasons": ["summer", "autumn", "winter"],
+    "estimatedBudget": "premium",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zugspitze_summit.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Zugspitze"
+    },
+    "topPOIs": [
+      {
+        "name": "Zugspitze",
+        "type": "Mountain summit",
+        "why": "Germany's highest point at 2962m, with a glacier plateau and four-country view.",
+        "practicalNote": "Go on a clear day only; the cogwheel and cable car combo is the classic loop.",
+        "coordinates": { "lat": 47.4211, "lng": 10.9853 }
+      },
+      {
+        "name": "Partnachklamm",
+        "type": "Gorge",
+        "why": "A thunderous, narrow gorge of rushing meltwater and tunnels near Garmisch.",
+        "practicalNote": "Paths get wet and slippery; expect spray and low light.",
+        "coordinates": { "lat": 47.4750, "lng": 11.1244 }
+      },
+      {
+        "name": "Eibsee",
+        "type": "Lake",
+        "why": "A startlingly turquoise lake at the foot of the Zugspitze.",
+        "practicalNote": "A flat 7km loop circles it; rent a boat in summer.",
+        "coordinates": { "lat": 47.4575, "lng": 10.9819 }
+      },
+      {
+        "name": "Garmisch-Partenkirchen Old Town",
+        "type": "Old town",
+        "why": "Two villages with painted facades and the historic ski-jump arena.",
+        "practicalNote": "The Ludwigstrasse in Partenkirchen has the best painted houses.",
+        "coordinates": { "lat": 47.4917, "lng": 11.0958 }
+      },
+      {
+        "name": "Schloss Linderhof",
+        "type": "Palace",
+        "why": "Ludwig II's small but lavish royal palace with mirrored halls and gardens.",
+        "practicalNote": "Within day-trip reach; combine with a drive toward the Ammergau Alps.",
+        "coordinates": { "lat": 47.5711, "lng": 10.9603 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Höllentalklamm",
+        "type": "Gorge",
+        "why": "A wilder, longer gorge than Partnach, gateway to a serious Zugspitze route.",
+        "bestTime": "Summer mornings",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.4569, "lng": 11.0431 }
+      },
+      {
+        "name": "Wank",
+        "type": "Cable car summit",
+        "why": "The sunny mountain facing the Zugspitze, with the best view back at the big peaks.",
+        "bestTime": "Clear afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.5117, "lng": 11.1492 }
+      },
+      {
+        "name": "Mittenwald",
+        "type": "Painted village",
+        "why": "A violin-making town with vivid fresco houses, calmer than Garmisch.",
+        "bestTime": "Weekdays",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.4422, "lng": 11.2606 }
+      },
+      {
+        "name": "Lautersee",
+        "type": "Mountain lake",
+        "why": "A quiet swimmable lake above Mittenwald with a gentle forest loop.",
+        "bestTime": "Warm summer days",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.4361, "lng": 11.2278 }
+      }
+    ],
+    "rainyDayOptions": ["Zugspitze glacier station experience on a clear day", "Werdenfels Museum in Garmisch-Partenkirchen", "Alpspitz-Wellenbad pool and spa", "Geigenbaumuseum violin museum in Mittenwald"],
+    "coordinates": { "lat": 47.4917, "lng": 11.0958 }
+  },
+  {
+    "id": "eifel",
+    "name": "Eifel",
+    "federalState": "Rhineland-Palatinate",
+    "region": "Volcanic Eifel",
+    "destinationType": "nature",
+    "tagline": "Volcanic lakes, dark skies and roads built for driving.",
+    "summary": "The Eifel is a low, rolling upland of extinct volcanoes whose craters now hold deep round lakes called Maare. It is one of Germany's quietest corners, with a dark-sky national park, the legendary Nürburgring and small abbey towns that see few tourists. Come here when you want space and silence more than landmarks.",
+    "moodTags": ["Lakes", "Forest", "Quiet nature", "Hidden gems", "Hiking", "Villages", "History"],
+    "bestFor": ["off-the-beaten-path travel", "stargazers and slow drivers", "quiet nature resets", "motorsport fans"],
+    "avoidIf": ["you want famous must-see sights", "you have no car"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Cologne", "Düsseldorf", "Frankfurt"],
+    "publicTransportFriendlyScore": 38,
+    "familyFriendlyScore": 70,
+    "soloFriendlyScore": 60,
+    "hiddenGemScore": 82,
+    "mustSeeScore": 42,
+    "natureScore": 82,
+    "cultureScore": 48,
+    "historyScore": 62,
+    "cityVibeScore": 15,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 60,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "low",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Weinfelder_Maar.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Eifel"
+    },
+    "topPOIs": [
+      {
+        "name": "Eifel National Park",
+        "type": "National park",
+        "why": "A protected beech-forest wilderness and certified Dark Sky reserve.",
+        "practicalNote": "The Wilder Kermeter area is most accessible; stay after dark for stars.",
+        "coordinates": { "lat": 50.6033, "lng": 6.4378 }
+      },
+      {
+        "name": "Dauner Maare",
+        "type": "Crater lakes",
+        "why": "Three round volcanic lakes near Daun, the postcard of the volcanic Eifel.",
+        "practicalNote": "An easy loop trail links the Weinfelder and Gemündener Maar.",
+        "coordinates": { "lat": 50.1750, "lng": 6.8417 }
+      },
+      {
+        "name": "Nürburgring",
+        "type": "Race circuit",
+        "why": "The historic Nordschleife motor-racing track in the green hills.",
+        "practicalNote": "Public driving sessions run on many days; check the calendar first.",
+        "coordinates": { "lat": 50.3356, "lng": 6.9475 }
+      },
+      {
+        "name": "Monschau",
+        "type": "Old town",
+        "why": "A storybook half-timbered town packed into a narrow river gorge.",
+        "practicalNote": "Park outside and walk in; lanes are steep and cobbled.",
+        "coordinates": { "lat": 50.5550, "lng": 6.2436 }
+      },
+      {
+        "name": "Maria Laach Abbey",
+        "type": "Abbey",
+        "why": "A serene Romanesque monastery beside its own volcanic lake.",
+        "practicalNote": "Free to visit; the lakeside walk pairs well with a café stop.",
+        "coordinates": { "lat": 50.4042, "lng": 7.2519 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Pulvermaar",
+        "type": "Crater lake",
+        "why": "The deepest and roundest Maar, calm enough for a quiet summer swim.",
+        "bestTime": "Warm weekday afternoons",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.1339, "lng": 6.9258 }
+      },
+      {
+        "name": "Wild Endert Valley",
+        "type": "River trail",
+        "why": "A wooded stream gorge with old mills, almost untouched by tourism.",
+        "bestTime": "Autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.1611, "lng": 7.0094 }
+      },
+      {
+        "name": "Burg Eltz",
+        "type": "Castle",
+        "why": "A perfectly preserved medieval castle hidden in a forested side valley.",
+        "bestTime": "Early morning before tour buses",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 50.2058, "lng": 7.3367 }
+      },
+      {
+        "name": "Wollseifen",
+        "type": "Ghost village",
+        "why": "An abandoned village inside the national park, eerie and free to walk through.",
+        "bestTime": "Quiet weekdays",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 50.5828, "lng": 6.3819 }
+      }
+    ],
+    "rainyDayOptions": ["Vulkanhaus volcano museum in Strohn", "Maria Laach Abbey church and shop", "Ring°Werk motorsport experience at the Nürburgring", "A coffee and mustard tasting in Monschau"],
+    "coordinates": { "lat": 50.3000, "lng": 6.6500 }
+  }
+]

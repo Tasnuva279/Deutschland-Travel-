@@ -1,0 +1,622 @@
+[
+  {
+    "id": "chiemsee",
+    "name": "Chiemsee",
+    "federalState": "Bavaria",
+    "region": "Chiemgau, Upper Bavaria",
+    "destinationType": "lake",
+    "tagline": "Bavaria's biggest lake, with two islands and the Alps behind it.",
+    "summary": "Chiemsee feels like an open breath of water with the Alps rising at the southern shore. You can cross by old paddle steamer to a royal palace on one island and a quiet monastery on the other. It is the kind of place where swimming, cycling and slow ferry rides fill a whole easy weekend.",
+    "moodTags": ["Lakes","Castles","Mountains","Family-friendly","Scenic train journey","Must-see classics"],
+    "bestFor": ["lakeside summer days","families with kids","easy day trips from Munich","cycling holidays"],
+    "avoidIf": ["you want nightlife and city buzz","you visit in deep winter expecting boat tours"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Munich", "Nuremberg", "Stuttgart"],
+    "publicTransportFriendlyScore": 72,
+    "familyFriendlyScore": 90,
+    "soloFriendlyScore": 68,
+    "hiddenGemScore": 38,
+    "mustSeeScore": 78,
+    "natureScore": 80,
+    "cultureScore": 70,
+    "historyScore": 72,
+    "cityVibeScore": 25,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 65,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Category:Chiemsee",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Chiemsee"
+    },
+    "topPOIs": [
+      {
+        "name": "Schloss Herrenchiemsee",
+        "type": "Palace",
+        "why": "King Ludwig II's unfinished answer to Versailles, set on its own forested island.",
+        "practicalNote": "Reached only by ferry from Prien-Stock; combine palace and grounds for half a day.",
+        "coordinates": { "lat": 47.8669, "lng": 12.3942 }
+      },
+      {
+        "name": "Fraueninsel (Frauenchiemsee)",
+        "type": "Island village",
+        "why": "A tiny car-free island with a working Benedictine abbey, smoked fish stalls and lanes of fishermen's houses.",
+        "practicalNote": "Same ferry line as Herreninsel; you can walk the whole island in under an hour.",
+        "coordinates": { "lat": 47.8983, "lng": 12.4256 }
+      },
+      {
+        "name": "Prien am Chiemsee",
+        "type": "Lakeside town",
+        "why": "The main hub for ferries, swimming and the historic Chiemsee railway to the harbour.",
+        "practicalNote": "Direct trains from Munich in about an hour; the nostalgic steam tram runs in season.",
+        "coordinates": { "lat": 47.8567, "lng": 12.3458 }
+      },
+      {
+        "name": "Bernau am Chiemsee",
+        "type": "Lakeside resort",
+        "why": "A quieter southern-shore base with reed beds, beaches and Alpine views across the water.",
+        "practicalNote": "Good for swimming away from the busier Prien side; bike rental available.",
+        "coordinates": { "lat": 47.8131, "lng": 12.3722 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Hirschauer Bucht",
+        "type": "Swimming bay",
+        "why": "A calm, shallow nature-reserve bay loved by locals for warm-water swimming and birdlife.",
+        "bestTime": "Late afternoon on a warm summer day",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.8728, "lng": 12.4044 }
+      },
+      {
+        "name": "Kampenwand cable car",
+        "type": "Viewpoint",
+        "why": "A short ride above Aschau gives the full lake-and-Alps panorama without a long climb.",
+        "bestTime": "Clear morning before haze builds",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.7589, "lng": 12.3539 }
+      },
+      {
+        "name": "Übersee-Feldwies",
+        "type": "Beach and delta",
+        "why": "The wide Tiroler-Ache delta with grassy beaches and the Expressionist Müller-Wischin museum nearby.",
+        "bestTime": "Summer evenings",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.8147, "lng": 12.4856 }
+      },
+      {
+        "name": "Seebruck",
+        "type": "Roman-era lakeside village",
+        "why": "Sits on the Roman site of Bedaium with a small museum and the lake's quieter northern shore.",
+        "bestTime": "Spring and early autumn",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.9389, "lng": 12.4869 }
+      }
+    ],
+    "rainyDayOptions": ["Schloss Herrenchiemsee interiors and the König-Ludwig II museum", "Prien's Chiemsee-Therme thermal baths", "Galerie im alten Rathaus, Prien", "A long café afternoon by the harbour in Prien-Stock"],
+    "coordinates": { "lat": 47.8667, "lng": 12.4167 }
+  },
+  {
+    "id": "koenigssee",
+    "name": "Königssee",
+    "federalState": "Bavaria",
+    "region": "Berchtesgaden, Berchtesgadener Land",
+    "destinationType": "lake",
+    "tagline": "A fjord-clear lake walled in by Alps and silent electric boats.",
+    "summary": "Königssee is the deep green water everyone pictures when they imagine the Alps, pinned between sheer cliffs in Berchtesgaden National Park. Only electric and rowing boats are allowed, so the loudest sound is the boatman's trumpet echoing off the rock. The little red-domed church of St. Bartholomä on its peninsula is one of the most photographed spots in Germany for good reason.",
+    "moodTags": ["Lakes","Mountains","Quiet nature","Hiking","Scenic train journey","Must-see classics"],
+    "bestFor": ["dramatic Alpine scenery","photography","slow nature resets","first-time Alps visitors"],
+    "avoidIf": ["you need step-free access everywhere","you want to avoid summer crowds","you dislike narrow boat queues"],
+    "idealDays": [1, 2, 3],
+    "startingCityFit": ["Munich", "Nuremberg"],
+    "publicTransportFriendlyScore": 55,
+    "familyFriendlyScore": 78,
+    "soloFriendlyScore": 70,
+    "hiddenGemScore": 30,
+    "mustSeeScore": 92,
+    "natureScore": 95,
+    "cultureScore": 50,
+    "historyScore": 60,
+    "cityVibeScore": 10,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "moderate",
+    "weatherSensitivity": 75,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Category:K%C3%B6nigssee",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:K%C3%B6nigssee"
+    },
+    "topPOIs": [
+      {
+        "name": "St. Bartholomä",
+        "type": "Pilgrimage church",
+        "why": "The iconic red-domed chapel on a wooded peninsula, framed by the Watzmann east face.",
+        "practicalNote": "Reachable only by the electric boat from Schönau; the famous echo stop is en route.",
+        "coordinates": { "lat": 47.5511, "lng": 12.9789 }
+      },
+      {
+        "name": "Königssee boat cruise",
+        "type": "Electric boat tour",
+        "why": "Near-silent boats glide under cliffs while the boatman plays a flugelhorn to the rock walls.",
+        "practicalNote": "Buy tickets early on summer mornings; the full route continues to Salet.",
+        "coordinates": { "lat": 47.5847, "lng": 12.9886 }
+      },
+      {
+        "name": "Obersee and Salet",
+        "type": "Hidden upper lake",
+        "why": "A short walk past Salet reveals a smaller, mirror-still lake with the Röthbach waterfall behind.",
+        "practicalNote": "Take the boat to its final stop, Salet, then walk 15 minutes to the Obersee.",
+        "coordinates": { "lat": 47.5267, "lng": 12.9981 }
+      },
+      {
+        "name": "Jenner mountain (Jennerbahn)",
+        "type": "Cable car and viewpoint",
+        "why": "A modern gondola lifts you to a panorama platform over the whole lake and the Watzmann.",
+        "practicalNote": "Valley station is a short walk from the Königssee car parks; reserve in peak season.",
+        "coordinates": { "lat": 47.5808, "lng": 13.0094 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Malerwinkel",
+        "type": "Viewpoint trail",
+        "why": "A short signposted loop from Schönau to the painter's-corner view few day-trippers find.",
+        "bestTime": "Early morning before the first boats fill",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.5908, "lng": 12.9869 }
+      },
+      {
+        "name": "Röthbachfall",
+        "type": "Waterfall",
+        "why": "Germany's highest waterfall, reached on foot beyond the Obersee in deep quiet.",
+        "bestTime": "Late spring with full snowmelt",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.5172, "lng": 13.0036 }
+      },
+      {
+        "name": "Rabenwand and Königsbach falls",
+        "type": "Forest cascades",
+        "why": "Small waterfalls on the eastern shore path that most visitors skip for the boat.",
+        "bestTime": "After rain in summer",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.5719, "lng": 12.9914 }
+      },
+      {
+        "name": "Hintersee (Ramsau)",
+        "type": "Nearby lake",
+        "why": "A small, painterly lake in the Zauberwald enchanted forest, far quieter than Königssee itself.",
+        "bestTime": "Autumn for reflections and colour",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.6017, "lng": 12.8536 }
+      }
+    ],
+    "rainyDayOptions": ["Salzbergwerk Berchtesgaden salt mine tour", "Dokumentation Obersalzberg history centre", "RupertusTherme spa in nearby Bad Reichenhall", "Haus der Berge national park visitor centre"],
+    "coordinates": { "lat": 47.5667, "lng": 12.9833 }
+  },
+  {
+    "id": "ruegen",
+    "name": "Rügen",
+    "federalState": "Mecklenburg-Vorpommern",
+    "region": "Baltic Coast",
+    "destinationType": "coast",
+    "tagline": "White chalk cliffs, seaside resorts and long Baltic beaches.",
+    "summary": "Rügen is Germany's largest island, a slow mix of chalk cliffs, beech forest and grand 19th-century spa towns with white wooden verandas. You can swim off wide sandy beaches, walk a national park along the famous Königsstuhl cliffs, and ride a steam train between the resorts. It rewards anyone who likes wind, light and space more than nightlife.",
+    "moodTags": ["Beach / island","Forest","History","Scenic train journey","Quiet nature","Must-see classics"],
+    "bestFor": ["beach holidays","families","cycling and coastal walks","quiet nature resets"],
+    "avoidIf": ["you want mountains","you need warm-sea swimming","you rely fully on car-free transport in remote corners"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Berlin", "Hamburg", "Hannover"],
+    "publicTransportFriendlyScore": 62,
+    "familyFriendlyScore": 88,
+    "soloFriendlyScore": 70,
+    "hiddenGemScore": 45,
+    "mustSeeScore": 80,
+    "natureScore": 85,
+    "cultureScore": 60,
+    "historyScore": 72,
+    "cityVibeScore": 30,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 70,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Category:R%C3%BCgen",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:R%C3%BCgen"
+    },
+    "topPOIs": [
+      {
+        "name": "Königsstuhl and Jasmund National Park",
+        "type": "Chalk cliffs and beech forest",
+        "why": "The towering white chalk cliffs above the Baltic, set in UNESCO-listed ancient beech forest.",
+        "practicalNote": "Park at Hagen and take the shuttle; the new skywalk viewpoint replaced the old cliff-edge platform.",
+        "coordinates": { "lat": 54.5708, "lng": 13.6531 }
+      },
+      {
+        "name": "Sellin Pier (Seebrücke Sellin)",
+        "type": "Pier and resort architecture",
+        "why": "The most photographed pier on the island, with its white restaurant pavilion over the sea.",
+        "practicalNote": "A grand staircase or a lift links the cliff-top promenade to the beach below.",
+        "coordinates": { "lat": 54.3781, "lng": 13.6925 }
+      },
+      {
+        "name": "Binz",
+        "type": "Seaside spa town",
+        "why": "Rügen's elegant flagship resort with white Bäderarchitektur villas and a long sandy beach.",
+        "practicalNote": "Main hub for the Rasender Roland steam train and easy beach access.",
+        "coordinates": { "lat": 54.4019, "lng": 13.6097 }
+      },
+      {
+        "name": "Cape Arkona",
+        "type": "Cape with lighthouses",
+        "why": "The island's dramatic northern tip with twin lighthouses, a Slavic temple site and clifftop walks.",
+        "practicalNote": "Cars stop at Putgarten; reach the cape by foot, bike taxi or a small road train.",
+        "coordinates": { "lat": 54.6783, "lng": 13.4319 }
+      },
+      {
+        "name": "Prora",
+        "type": "Historic complex and museum",
+        "why": "The vast Nazi-era seaside resort building, now part museum, part hotel, a stark history lesson.",
+        "practicalNote": "The Prora documentation centre explains the site; the beach in front is excellent.",
+        "coordinates": { "lat": 54.4533, "lng": 13.5694 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Vilm island",
+        "type": "Protected island",
+        "why": "A strictly limited nature reserve of primeval forest, visited only on small guided boat tours.",
+        "bestTime": "Book a guided tour from Lauterbach in summer",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.3219, "lng": 13.5306 }
+      },
+      {
+        "name": "Kap Arkona's Vitt fishing village",
+        "type": "Thatched hamlet",
+        "why": "A tiny circle of reed-roofed cottages and a chapel hidden below the cliffs near Arkona.",
+        "bestTime": "Early morning or evening light",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 54.6753, "lng": 13.4406 }
+      },
+      {
+        "name": "Jagdschloss Granitz",
+        "type": "Hunting castle",
+        "why": "A hilltop castle with a dizzying iron spiral tower and forest views over the island.",
+        "bestTime": "Clear spring or autumn day",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 54.3856, "lng": 13.6444 }
+      },
+      {
+        "name": "Mönchgut peninsula",
+        "type": "Heath and fishing villages",
+        "why": "A gentle peninsula of heathland, old fishing villages like Gager and quiet Baltic coves.",
+        "bestTime": "Late summer when the heath flowers",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.3197, "lng": 13.7261 }
+      }
+    ],
+    "rainyDayOptions": ["Prora documentation centre and museums", "Ozeaneum aquarium in nearby Stralsund", "AHOI Bad water park in Sellin", "Granitz hunting castle interiors"],
+    "coordinates": { "lat": 54.4167, "lng": 13.4 }
+  },
+  {
+    "id": "sylt",
+    "name": "Sylt",
+    "federalState": "Schleswig-Holstein",
+    "region": "North Frisian Islands, North Sea",
+    "destinationType": "coast",
+    "tagline": "Germany's chic North Sea island of dunes, wind and long beaches.",
+    "summary": "Sylt is a thin ribbon of dunes, heath and 40 kilometres of beach where the North Sea light keeps changing all day. It carries a polished, sometimes pricey reputation, but the real pull is raw nature: shifting red cliffs at Kampen, the lighthouse at the wild northern tip, and oysters straight from the Wadden Sea. Reach it by the causeway train and the pace shifts to wind and tides.",
+    "moodTags": ["Beach / island","Quiet nature","Villages","Scenic train journey","Romantic escape","Must-see classics"],
+    "bestFor": ["beach and dune walks","wellness and seafood weekends","windswept solo trips","couples"],
+    "avoidIf": ["you are on a tight budget","you want warm calm seas","you dislike strong wind"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Hamburg", "Bremen", "Hannover"],
+    "publicTransportFriendlyScore": 70,
+    "familyFriendlyScore": 75,
+    "soloFriendlyScore": 72,
+    "hiddenGemScore": 35,
+    "mustSeeScore": 82,
+    "natureScore": 82,
+    "cultureScore": 50,
+    "historyScore": 48,
+    "cityVibeScore": 35,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 75,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "luxury",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Category:Sylt",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Sylt"
+    },
+    "topPOIs": [
+      {
+        "name": "Westerland beach and promenade",
+        "type": "Main beach town",
+        "why": "The island's lively core with the widest beaches, surf schools and the train terminus.",
+        "practicalNote": "Where the car-train and most direct trains arrive; busiest beach in summer.",
+        "coordinates": { "lat": 54.9075, "lng": 8.3036 }
+      },
+      {
+        "name": "Rotes Kliff, Kampen",
+        "type": "Red cliff and viewpoint",
+        "why": "Glowing red-brown cliffs above the beach, best at sunset, beside the upscale village of Kampen.",
+        "practicalNote": "Walk the Wennigstedt-Kampen clifftop path; the Uwe-Düne nearby is the island's highest point.",
+        "coordinates": { "lat": 54.9461, "lng": 8.3411 }
+      },
+      {
+        "name": "List and Ellenbogen",
+        "type": "Northern tip",
+        "why": "Germany's northernmost village, with the wild Ellenbogen sand spit and two old lighthouses.",
+        "practicalNote": "The Ellenbogen is a private toll road for cars; List harbour has famous fish kiosks.",
+        "coordinates": { "lat": 55.0181, "lng": 8.4408 }
+      },
+      {
+        "name": "Keitum",
+        "type": "Historic Frisian village",
+        "why": "The green, captain's-house heart of old Sylt, with thatched roofs, hedges and a quiet church.",
+        "practicalNote": "Far calmer than Westerland; lovely for a slow walk and tea.",
+        "coordinates": { "lat": 54.8939, "lng": 8.3669 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Morsum Kliff",
+        "type": "Geological cliff",
+        "why": "A striped, multi-coloured cliff of ancient sediments on the quiet eastern side, far from the crowds.",
+        "bestTime": "Low evening sun",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.8736, "lng": 8.4439 }
+      },
+      {
+        "name": "Hörnum Odde",
+        "type": "Shifting southern point",
+        "why": "The ever-changing southern sandspit with seal sightings and a lighthouse, reshaped by every storm.",
+        "bestTime": "Around low tide",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.7558, "lng": 8.2933 }
+      },
+      {
+        "name": "Braderup heath (Braderuper Heide)",
+        "type": "Heathland reserve",
+        "why": "Purple heath and dunes between Kampen and Braderup, glorious and almost empty in late summer.",
+        "bestTime": "August and September when the heather blooms",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.9242, "lng": 8.3531 }
+      },
+      {
+        "name": "Wattwanderung from Keitum",
+        "type": "Guided mudflat walk",
+        "why": "A guided walk straight onto the Wadden Sea floor at low tide, the island's other face.",
+        "bestTime": "Tide-dependent; book a guide",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 54.8908, "lng": 8.3858 }
+      }
+    ],
+    "rainyDayOptions": ["Sylt Aquarium in Westerland", "Syltness Center and the Sylter Welle indoor pool", "Sylt Museum and Altfriesisches Haus in Keitum", "A long seafood and oyster lunch in List"],
+    "coordinates": { "lat": 54.9092, "lng": 8.3458 }
+  },
+  {
+    "id": "wadden-sea",
+    "name": "Wadden Sea (Nordfriesland)",
+    "federalState": "Schleswig-Holstein",
+    "region": "Nordfriesland, North Sea coast",
+    "destinationType": "coast",
+    "tagline": "A tidal world of mudflats, seals and Halligen that vanishes twice a day.",
+    "summary": "The Nordfriesland Wadden Sea is a UNESCO World Heritage tidal flat where the sea pulls back twice a day to reveal a living seabed you can walk across. From the mainland and St. Peter-Ording you can join guided mudflat walks, watch seals on sandbanks and reach the low Halligen islands that flood in winter storms. It is wide, flat, weather-driven nature, more about sky and tide than sights.",
+    "moodTags": ["Beach / island","Quiet nature","Villages","Hidden gems","Family-friendly"],
+    "bestFor": ["mudflat walks","birdwatching and seal trips","quiet nature resets","families who like wide beaches"],
+    "avoidIf": ["you need constant indoor backups","you want mountains or forest","you dislike grey changeable weather"],
+    "idealDays": [2, 3, 4],
+    "startingCityFit": ["Hamburg", "Bremen", "Hannover"],
+    "publicTransportFriendlyScore": 50,
+    "familyFriendlyScore": 82,
+    "soloFriendlyScore": 65,
+    "hiddenGemScore": 65,
+    "mustSeeScore": 62,
+    "natureScore": 92,
+    "cultureScore": 48,
+    "historyScore": 55,
+    "cityVibeScore": 10,
+    "hikingDifficulty": "easy",
+    "heightExposure": "none",
+    "weatherSensitivity": 80,
+    "bestSeasons": ["spring", "summer", "autumn"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Category:Wadden_Sea",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Wadden_Sea"
+    },
+    "topPOIs": [
+      {
+        "name": "St. Peter-Ording beach",
+        "type": "Wide tidal beach",
+        "why": "A vast sand beach famous for its stilt houses (Pfahlbauten) and kite-surfing in the shallows.",
+        "practicalNote": "The sea can be far out at low tide; the stilt restaurants are a 20-minute walk over sand.",
+        "coordinates": { "lat": 54.3097, "lng": 8.6394 }
+      },
+      {
+        "name": "Hallig Hooge",
+        "type": "Tidal marsh island",
+        "why": "A low Hallig of farmsteads built on man-made mounds (Warften) that the sea floods in winter.",
+        "practicalNote": "Reached by ferry from Schlüttsiel; day trips are possible but an overnight is calmer.",
+        "coordinates": { "lat": 54.5750, "lng": 8.5500 }
+      },
+      {
+        "name": "Multimar Wattforum, Tönning",
+        "type": "National park centre",
+        "why": "The Wadden Sea visitor centre with a whale skeleton, aquariums and tide explanations.",
+        "practicalNote": "The best wet-weather introduction to the ecosystem before you walk the flats.",
+        "coordinates": { "lat": 54.3169, "lng": 8.9442 }
+      },
+      {
+        "name": "Guided Wattwanderung (mudflat hike)",
+        "type": "Guided nature walk",
+        "why": "Walking the exposed seabed with a certified guide to find lugworms, crabs and seal haul-outs.",
+        "practicalNote": "Only go with a licensed guide; tides turn fast and fog rolls in without warning.",
+        "coordinates": { "lat": 54.4944, "lng": 8.8278 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Westerhever Lighthouse",
+        "type": "Lighthouse on the salt marsh",
+        "why": "A red-and-white lighthouse reached on foot across open marsh, one of the coast's iconic lonely walks.",
+        "bestTime": "Golden hour with a falling tide",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 54.3744, "lng": 8.6386 }
+      },
+      {
+        "name": "Hamburger Hallig",
+        "type": "Causeway peninsula",
+        "why": "A half-island reached by a long dam, prime ground for huge flocks of geese and waders.",
+        "bestTime": "Spring and autumn bird migration",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.5969, "lng": 8.8186 }
+      },
+      {
+        "name": "Husum harbour and old town",
+        "type": "Historic port town",
+        "why": "Theodor Storm's grey-but-charming home town, with a tidal harbour and spring crocus meadows.",
+        "bestTime": "Late March for the crocus bloom in the castle park",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 54.4786, "lng": 9.0517 }
+      },
+      {
+        "name": "Hallig Langeness",
+        "type": "Remote marsh island",
+        "why": "The largest Hallig, a string of lonely Warften connected by a narrow lorry-train rail line.",
+        "bestTime": "Calm summer days",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 54.6306, "lng": 8.5917 }
+      }
+    ],
+    "rainyDayOptions": ["Multimar Wattforum national park centre in Tönning", "Dünen-Therme spa in St. Peter-Ording", "NordseeMuseum / Nissenhaus in Husum", "Schloss vor Husum museum"],
+    "coordinates": { "lat": 54.4833, "lng": 8.6833 }
+  },
+  {
+    "id": "allgaeu",
+    "name": "Allgäu",
+    "federalState": "Bavaria",
+    "region": "Swabia, Bavarian Alps and foothills",
+    "destinationType": "alps",
+    "tagline": "Green Alpine meadows, fairy-tale castles and quiet mountain lakes.",
+    "summary": "The Allgäu is the soft, rolling face of the German Alps, where dairy meadows climb into real mountains and King Ludwig's Neuschwanstein rises out of the foothills. You can hike high ridges above Oberstdorf, soak in mountain lakes, and still end the day in a cosy village with cheese and a brass band. It blends bucket-list castles with genuinely quiet valleys if you drive a little further.",
+    "moodTags": ["Mountains","Castles","Lakes","Hiking","Villages","Scenic train journey"],
+    "bestFor": ["mountain hiking","castle sightseeing","families","alpine wellness weekends"],
+    "avoidIf": ["you want a coast or big city","you need fully step-free mountain access","you dislike driving between sights"],
+    "idealDays": [3, 4, 5],
+    "startingCityFit": ["Munich", "Stuttgart", "Nuremberg"],
+    "publicTransportFriendlyScore": 60,
+    "familyFriendlyScore": 88,
+    "soloFriendlyScore": 70,
+    "hiddenGemScore": 48,
+    "mustSeeScore": 85,
+    "natureScore": 90,
+    "cultureScore": 62,
+    "historyScore": 68,
+    "cityVibeScore": 20,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "moderate",
+    "weatherSensitivity": 70,
+    "bestSeasons": ["spring", "summer", "autumn", "winter"],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Category:Allg%C3%A4u",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Allg%C3%A4u"
+    },
+    "topPOIs": [
+      {
+        "name": "Schloss Neuschwanstein",
+        "type": "Castle",
+        "why": "King Ludwig II's storybook castle on a crag, the most famous building in Germany.",
+        "practicalNote": "Book timed tickets well ahead; pair it with neighbouring Hohenschwangau and the Marienbrücke view.",
+        "coordinates": { "lat": 47.5576, "lng": 10.7498 }
+      },
+      {
+        "name": "Nebelhorn (Oberstdorf)",
+        "type": "Mountain and cable car",
+        "why": "A cable car to a 2,224 m summit with a famous panorama of over 400 Alpine peaks.",
+        "practicalNote": "Start in Oberstdorf; the Hindelanger ridge trail starts here for experienced hikers.",
+        "coordinates": { "lat": 47.4222, "lng": 10.3414 }
+      },
+      {
+        "name": "Breitachklamm",
+        "type": "Gorge",
+        "why": "A dramatic, narrow river gorge near Oberstdorf, walkable on railed paths year-round.",
+        "practicalNote": "Sturdy shoes and a rain layer; spectacular and icy in winter.",
+        "coordinates": { "lat": 47.3789, "lng": 10.2186 }
+      },
+      {
+        "name": "Alpsee and Hohenschwangau",
+        "type": "Lake and castle",
+        "why": "A clear foothill lake below Ludwig's childhood castle, with rowing boats and an easy shore loop.",
+        "practicalNote": "Same valley as Neuschwanstein; the lakeside walk is calm and free.",
+        "coordinates": { "lat": 47.5556, "lng": 10.7361 }
+      },
+      {
+        "name": "Füssen old town",
+        "type": "Historic town",
+        "why": "A colourful Baroque town at the foot of the castles, with a hilltop monastery and the Lech river.",
+        "practicalNote": "The end of the Romantic Road and a good rail base for the region.",
+        "coordinates": { "lat": 47.5713, "lng": 10.7016 }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Hintersteiner Tal (Bad Hindelang)",
+        "type": "Quiet alpine valley",
+        "why": "A long, peaceful valley of pastures and waterfalls that most castle visitors never reach.",
+        "bestTime": "Early summer for the waterfalls",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.4933, "lng": 10.4203 }
+      },
+      {
+        "name": "Schrecksee",
+        "type": "High mountain lake",
+        "why": "A heart-shaped alpine lake high above the Hinterstein valley, a reward for a long uphill hike.",
+        "bestTime": "Midsummer; start very early",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.4044, "lng": 10.4639 }
+      },
+      {
+        "name": "Wieskirche",
+        "type": "Rococo pilgrimage church",
+        "why": "A UNESCO-listed meadow church with breathtaking Rococo interiors, just east of the Allgäu.",
+        "bestTime": "Weekday mornings",
+        "crowdLevel": "moderate",
+        "coordinates": { "lat": 47.6803, "lng": 10.9000 }
+      },
+      {
+        "name": "Alatsee",
+        "type": "Forest lake",
+        "why": "A small, eerily green lake near Füssen wrapped in legend and quiet forest paths.",
+        "bestTime": "Calm spring or autumn days",
+        "crowdLevel": "quiet",
+        "coordinates": { "lat": 47.5683, "lng": 10.6356 }
+      }
+    ],
+    "rainyDayOptions": ["Museum der bayerischen Könige in Hohenschwangau", "Kristall-Therme or Alpamare-style alpine spas in Oberstdorf", "Festspielhaus Füssen and the Füssen town museum in the former monastery", "Breitachklamm gorge walk in rain gear"],
+    "coordinates": { "lat": 47.55, "lng": 10.3333 }
+  }
+]

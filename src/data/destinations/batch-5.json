@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "bamberg",
+    "name": "Bamberg",
+    "federalState": "Bavaria",
+    "region": "Upper Franconia",
+    "destinationType": "old-town",
+    "tagline": "A UNESCO old town built on seven hills and a smoky beer tradition.",
+    "summary": "Bamberg survived the war almost untouched, so its medieval and baroque streets still feel lived-in rather than restored. The old town hall sits on its own island in the river, and the local Rauchbier tastes faintly of woodsmoke. It rewards slow wandering and a long evening in a beer cellar.",
+    "moodTags": [
+      "Old towns",
+      "History",
+      "Museums",
+      "Hidden gems",
+      "Romantic escape",
+      "Must-see classics"
+    ],
+    "bestFor": [
+      "slow weekends",
+      "beer and food lovers",
+      "history fans",
+      "couples"
+    ],
+    "avoidIf": [
+      "you want big-city nightlife",
+      "you need flat step-free streets everywhere"
+    ],
+    "idealDays": [
+      2,
+      3
+    ],
+    "startingCityFit": [
+      "Nuremberg",
+      "Munich",
+      "Frankfurt"
+    ],
+    "publicTransportFriendlyScore": 78,
+    "familyFriendlyScore": 62,
+    "soloFriendlyScore": 75,
+    "hiddenGemScore": 58,
+    "mustSeeScore": 74,
+    "natureScore": 38,
+    "cultureScore": 82,
+    "historyScore": 90,
+    "cityVibeScore": 48,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 50,
+    "bestSeasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Altes_Rathaus_Bamberg.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Bamberg"
+    },
+    "topPOIs": [
+      {
+        "name": "Altes Rathaus",
+        "type": "Landmark",
+        "why": "A frescoed old town hall standing on an island in the Regnitz, reached by two bridges.",
+        "practicalNote": "Houses a porcelain museum; the painted facade is the photo everyone takes.",
+        "coordinates": {
+          "lat": 49.8917,
+          "lng": 10.8847
+        }
+      },
+      {
+        "name": "Bamberger Dom",
+        "type": "Cathedral",
+        "why": "A four-towered imperial cathedral holding the famous Bamberg Horseman statue.",
+        "practicalNote": "Free entry; dress respectfully and check for service times.",
+        "coordinates": {
+          "lat": 49.8906,
+          "lng": 10.8825
+        }
+      },
+      {
+        "name": "Neue Residenz & Rosengarten",
+        "type": "Palace garden",
+        "why": "Baroque rooms and a rose garden terrace with a view over the rooftops.",
+        "practicalNote": "The garden is free; the café behind it is a quiet spot for coffee.",
+        "coordinates": {
+          "lat": 49.8914,
+          "lng": 10.8814
+        }
+      },
+      {
+        "name": "Schlenkerla",
+        "type": "Brewery tavern",
+        "why": "The historic home of Bamberg's smoked Rauchbier, poured straight from the wooden barrel.",
+        "practicalNote": "No reservations, gets packed by early evening; come before 6pm.",
+        "coordinates": {
+          "lat": 49.8911,
+          "lng": 10.8839
+        }
+      },
+      {
+        "name": "Klein-Venedig",
+        "type": "Historic quarter",
+        "why": "A row of old fishermen's houses leaning over the river, nicknamed Little Venice.",
+        "practicalNote": "Best seen from the Untere Brücke or a short river boat trip.",
+        "coordinates": {
+          "lat": 49.8931,
+          "lng": 10.8889
+        }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Altenburg",
+        "type": "Hilltop castle",
+        "why": "A medieval castle on the highest of the seven hills with a wide valley view and a rustic tavern.",
+        "bestTime": "Late afternoon before sunset",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.8758,
+          "lng": 10.8567
+        }
+      },
+      {
+        "name": "Sankt Michael Kloster",
+        "type": "Former monastery",
+        "why": "A hilltop monastery church with a ceiling painted with hundreds of herbs and flowers.",
+        "bestTime": "Midday weekday",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.8939,
+          "lng": 10.8806
+        }
+      },
+      {
+        "name": "Spezial-Keller",
+        "type": "Beer garden",
+        "why": "A hillside cellar where locals drink smoked beer under chestnut trees with a town view.",
+        "bestTime": "Warm evening",
+        "crowdLevel": "moderate",
+        "coordinates": {
+          "lat": 49.8869,
+          "lng": 10.8761
+        }
+      },
+      {
+        "name": "Kleberei district lanes",
+        "type": "Old streets",
+        "why": "The gardeners' quarter, a UNESCO-listed area of low houses and old market gardens few tourists reach.",
+        "bestTime": "Morning",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.9006,
+          "lng": 10.9011
+        }
+      }
+    ],
+    "rainyDayOptions": [
+      "Historisches Museum Bamberg in the Alte Hofhaltung",
+      "Diözesanmuseum next to the cathedral",
+      "Bamberg Natural History Museum",
+      "A long Rauchbier afternoon at Schlenkerla"
+    ],
+    "coordinates": {
+      "lat": 49.8917,
+      "lng": 10.8917
+    }
+  },
+  {
+    "id": "rothenburg",
+    "name": "Rothenburg ob der Tauber",
+    "federalState": "Bavaria",
+    "region": "Middle Franconia / Romantic Road",
+    "destinationType": "old-town",
+    "tagline": "Walkable medieval walls and storybook lanes above the Tauber valley.",
+    "summary": "Rothenburg is the most complete walled medieval town on the Romantic Road, and yes it knows it. Walk the covered ramparts at dusk after the day-trippers leave and the half-timbered lanes feel almost staged in the best way. It is small, very photogenic, and unapologetically touristy.",
+    "moodTags": [
+      "Old towns",
+      "History",
+      "Castles",
+      "Romantic escape",
+      "Must-see classics",
+      "Villages"
+    ],
+    "bestFor": [
+      "first-time visitors",
+      "couples",
+      "photographers",
+      "Romantic Road trips"
+    ],
+    "avoidIf": [
+      "you dislike crowds and souvenir shops",
+      "you want a big or modern city"
+    ],
+    "idealDays": [
+      1,
+      2
+    ],
+    "startingCityFit": [
+      "Nuremberg",
+      "Munich",
+      "Frankfurt",
+      "Stuttgart"
+    ],
+    "publicTransportFriendlyScore": 52,
+    "familyFriendlyScore": 70,
+    "soloFriendlyScore": 66,
+    "hiddenGemScore": 24,
+    "mustSeeScore": 86,
+    "natureScore": 42,
+    "cultureScore": 72,
+    "historyScore": 88,
+    "cityVibeScore": 30,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 58,
+    "bestSeasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rothenburg_ob_der_Tauber_Plonlein.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Rothenburg_ob_der_Tauber"
+    },
+    "topPOIs": [
+      {
+        "name": "Plönlein",
+        "type": "Landmark corner",
+        "why": "The fork of two lanes framed by a yellow house and two towers, the town's signature view.",
+        "practicalNote": "Crowded midday; arrive before 9am or after 6pm for a clear shot.",
+        "coordinates": {
+          "lat": 49.3736,
+          "lng": 10.1789
+        }
+      },
+      {
+        "name": "Stadtmauer (town wall walk)",
+        "type": "City wall",
+        "why": "A covered rampart you can walk almost all the way around the old town.",
+        "practicalNote": "Free and open all hours; steps make it tricky for wheelchairs.",
+        "coordinates": {
+          "lat": 49.3781,
+          "lng": 10.1797
+        }
+      },
+      {
+        "name": "Rathaus & Rathausturm",
+        "type": "Town hall tower",
+        "why": "Climb the steep tower for a rooftop view over the whole walled town.",
+        "practicalNote": "Narrow stairs, small fee, not for those uneasy with tight spaces.",
+        "coordinates": {
+          "lat": 49.3781,
+          "lng": 10.1786
+        }
+      },
+      {
+        "name": "St. Jakobskirche",
+        "type": "Church",
+        "why": "Home to the Holy Blood Altar carved by Tilman Riemenschneider, a masterwork of woodcarving.",
+        "practicalNote": "Small entry fee; the altar is upstairs in the west gallery.",
+        "coordinates": {
+          "lat": 49.3789,
+          "lng": 10.1789
+        }
+      },
+      {
+        "name": "Burggarten",
+        "type": "Castle garden",
+        "why": "A green park on the old castle site with the best view down into the Tauber valley.",
+        "practicalNote": "Free; lovely at sunset and far quieter than the main lanes.",
+        "coordinates": {
+          "lat": 49.3786,
+          "lng": 10.1739
+        }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Topplerschlösschen",
+        "type": "Tower house",
+        "why": "A tiny medieval mayor's water tower house down in the valley, oddly tall and rarely visited.",
+        "bestTime": "Late morning",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.3711,
+          "lng": 10.1656
+        }
+      },
+      {
+        "name": "Doppelbrücke",
+        "type": "Stone bridge",
+        "why": "A two-tiered medieval bridge over the Tauber, on a quiet walking path below the town.",
+        "bestTime": "Afternoon",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.3719,
+          "lng": 10.1664
+        }
+      },
+      {
+        "name": "Kobolzeller Kirche",
+        "type": "Pilgrimage chapel",
+        "why": "A small valley church on the walk down from the town, almost always empty.",
+        "bestTime": "Morning",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.3722,
+          "lng": 10.1697
+        }
+      },
+      {
+        "name": "Tauber valley path to Detwang",
+        "type": "Walking trail",
+        "why": "An easy riverside walk to a tiny village with another Riemenschneider altar.",
+        "bestTime": "Spring or autumn",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.3856,
+          "lng": 10.1719
+        }
+      }
+    ],
+    "rainyDayOptions": [
+      "Mittelalterliches Kriminalmuseum (medieval crime museum)",
+      "Deutsches Weihnachtsmuseum",
+      "RothenburgMuseum in the old Dominican convent",
+      "A coffee and Schneeball pastry in a vaulted café"
+    ],
+    "coordinates": {
+      "lat": 49.3756,
+      "lng": 10.1789
+    }
+  },
+  {
+    "id": "heidelberg",
+    "name": "Heidelberg",
+    "federalState": "Baden-Württemberg",
+    "region": "Rhine-Neckar / Odenwald",
+    "destinationType": "old-town",
+    "tagline": "A romantic castle ruin above a river and Germany's oldest university.",
+    "summary": "Heidelberg is the cliché of romantic Germany done well: a red-stone castle ruin half-buried in greenery, a baroque old town along the Neckar, and a student energy that keeps it from feeling like a museum. The Philosophers' Walk on the far bank gives the postcard view that drew the Romantics here. It is busy, beautiful, and easy to reach.",
+    "moodTags": [
+      "Old towns",
+      "Castles",
+      "History",
+      "Museums",
+      "Romantic escape",
+      "Must-see classics",
+      "Big city vibe"
+    ],
+    "bestFor": [
+      "first-time visitors",
+      "couples",
+      "culture and history fans",
+      "easy weekend breaks"
+    ],
+    "avoidIf": [
+      "you want quiet and few crowds",
+      "you are looking for wild nature"
+    ],
+    "idealDays": [
+      2,
+      3
+    ],
+    "startingCityFit": [
+      "Frankfurt",
+      "Stuttgart",
+      "Heidelberg",
+      "Cologne"
+    ],
+    "publicTransportFriendlyScore": 88,
+    "familyFriendlyScore": 72,
+    "soloFriendlyScore": 82,
+    "hiddenGemScore": 28,
+    "mustSeeScore": 88,
+    "natureScore": 52,
+    "cultureScore": 84,
+    "historyScore": 86,
+    "cityVibeScore": 66,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 48,
+    "bestSeasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Heidelberg_corr.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 3.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Heidelberg"
+    },
+    "topPOIs": [
+      {
+        "name": "Schloss Heidelberg",
+        "type": "Castle ruin",
+        "why": "A dramatic red sandstone castle above the town with the huge Great Tun wine barrel inside.",
+        "practicalNote": "Reach it by the Bergbahn funicular or a steep climb; ticket includes the courtyard and barrel.",
+        "coordinates": {
+          "lat": 49.4106,
+          "lng": 8.7156
+        }
+      },
+      {
+        "name": "Alte Brücke (Karl Theodor Bridge)",
+        "type": "Bridge",
+        "why": "The classic arched stone bridge over the Neckar with the castle rising behind it.",
+        "practicalNote": "Free; rub the brass monkey statue at the entrance for the local good-luck tradition.",
+        "coordinates": {
+          "lat": 49.4128,
+          "lng": 8.7106
+        }
+      },
+      {
+        "name": "Philosophenweg",
+        "type": "Walking path",
+        "why": "A hillside path on the north bank with the best framed view of the old town and castle.",
+        "practicalNote": "Steep start via the Schlangenweg steps; wear proper shoes.",
+        "coordinates": {
+          "lat": 49.415,
+          "lng": 8.7075
+        }
+      },
+      {
+        "name": "Hauptstraße & Marktplatz",
+        "type": "Old town street",
+        "why": "One of Germany's longest pedestrian streets, lined with cafés, the church and the old town hall.",
+        "practicalNote": "Very busy on weekends; the side lanes are calmer.",
+        "coordinates": {
+          "lat": 49.4119,
+          "lng": 8.7064
+        }
+      },
+      {
+        "name": "Universitätsplatz & Studentenkarzer",
+        "type": "University site",
+        "why": "The heart of Germany's oldest university, including the old student jail covered in graffiti.",
+        "practicalNote": "The Karzer and university museum need a small combined ticket.",
+        "coordinates": {
+          "lat": 49.4108,
+          "lng": 8.7058
+        }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Thingstätte am Heiligenberg",
+        "type": "Amphitheatre",
+        "why": "A vast 1930s open-air amphitheatre hidden in the forest above the Philosophers' Walk.",
+        "bestTime": "Quiet weekday afternoon",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.4256,
+          "lng": 8.715
+        }
+      },
+      {
+        "name": "Heiligenberg monastery ruins",
+        "type": "Ruins",
+        "why": "Overgrown medieval monastery ruins deep in the woods, with old Celtic earthworks nearby.",
+        "bestTime": "Spring or autumn",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.4264,
+          "lng": 8.7128
+        }
+      },
+      {
+        "name": "Schwetzingen Palace gardens",
+        "type": "Palace garden",
+        "why": "A short trip away, a baroque and English garden with a mosque folly, far calmer than the castle.",
+        "bestTime": "Late spring",
+        "crowdLevel": "moderate",
+        "coordinates": {
+          "lat": 49.3828,
+          "lng": 8.5694
+        }
+      },
+      {
+        "name": "Königstuhl summit by Bergbahn",
+        "type": "Viewpoint",
+        "why": "The upper funicular line climbs above the castle to a forested summit with valley views.",
+        "bestTime": "Clear morning",
+        "crowdLevel": "moderate",
+        "coordinates": {
+          "lat": 49.3989,
+          "lng": 8.7269
+        }
+      }
+    ],
+    "rainyDayOptions": [
+      "Deutsches Apotheken-Museum inside the castle",
+      "Kurpfälzisches Museum on the Hauptstraße",
+      "Studentenkarzer (old student jail)",
+      "A long café stop on the Marktplatz"
+    ],
+    "coordinates": {
+      "lat": 49.4094,
+      "lng": 8.6939
+    }
+  },
+  {
+    "id": "freiburg",
+    "name": "Freiburg",
+    "federalState": "Baden-Württemberg",
+    "region": "Southern Black Forest / Breisgau",
+    "destinationType": "city",
+    "tagline": "Germany's sunniest city, where Black Forest hills meet vineyards and canals.",
+    "summary": "Freiburg sits where the southern Black Forest drops into the Rhine plain, so a tram ride takes you from a Gothic minster to forest trails in minutes. Little water channels called Bächle run through the cobbled old town, and the university keeps the cafés lively. It is green, sunny and a perfect base for the southern Black Forest.",
+    "moodTags": [
+      "Old towns",
+      "Forest",
+      "Hiking",
+      "Big city vibe",
+      "History",
+      "Scenic train journey",
+      "Family-friendly"
+    ],
+    "bestFor": [
+      "nature plus city combos",
+      "first-time visitors",
+      "families",
+      "Black Forest bases"
+    ],
+    "avoidIf": [
+      "you want flat coastal scenery",
+      "you dislike student-town busyness"
+    ],
+    "idealDays": [
+      2,
+      3,
+      4
+    ],
+    "startingCityFit": [
+      "Freiburg",
+      "Stuttgart",
+      "Frankfurt"
+    ],
+    "publicTransportFriendlyScore": 90,
+    "familyFriendlyScore": 80,
+    "soloFriendlyScore": 84,
+    "hiddenGemScore": 40,
+    "mustSeeScore": 72,
+    "natureScore": 76,
+    "cultureScore": 74,
+    "historyScore": 72,
+    "cityVibeScore": 70,
+    "hikingDifficulty": "moderate",
+    "heightExposure": "low",
+    "weatherSensitivity": 52,
+    "bestSeasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Freiburg_Muenster_Sicht_Schlossberg.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Freiburg_im_Breisgau"
+    },
+    "topPOIs": [
+      {
+        "name": "Freiburger Münster",
+        "type": "Cathedral",
+        "why": "A red sandstone Gothic minster with a filigree open spire you can climb.",
+        "practicalNote": "A daily market fills the square around it; tower climb is steep and has a fee.",
+        "coordinates": {
+          "lat": 47.9956,
+          "lng": 7.8528
+        }
+      },
+      {
+        "name": "Schlossberg",
+        "type": "City hill",
+        "why": "A wooded hill right beside the old town with a tower viewpoint over the city and the Vosges beyond.",
+        "practicalNote": "Reach it on foot or by the Schlossbergbahn funicular.",
+        "coordinates": {
+          "lat": 47.9967,
+          "lng": 7.8589
+        }
+      },
+      {
+        "name": "Altstadt & Bächle",
+        "type": "Old town",
+        "why": "Cobbled lanes with little running water channels and mosaic shop signs underfoot.",
+        "practicalNote": "Local legend says step in a Bächle and you will marry a Freiburger.",
+        "coordinates": {
+          "lat": 47.9947,
+          "lng": 7.8517
+        }
+      },
+      {
+        "name": "Augustinermuseum",
+        "type": "Art museum",
+        "why": "Medieval art and the original minster sculptures, set in a former monastery.",
+        "practicalNote": "Closed Mondays; one of the calmer rainy-day picks.",
+        "coordinates": {
+          "lat": 47.9939,
+          "lng": 7.8536
+        }
+      },
+      {
+        "name": "Schauinsland cable car",
+        "type": "Cable car",
+        "why": "Germany's longest loop cable car climbs to a 1,284m Black Forest summit with wide views.",
+        "practicalNote": "Reach the valley station by tram and bus; dress warmer at the top.",
+        "coordinates": {
+          "lat": 47.9136,
+          "lng": 7.8989
+        }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Kanonenplatz viewpoint",
+        "type": "Viewpoint",
+        "why": "A quiet terrace on the Schlossberg with a free view over the old town rooftops.",
+        "bestTime": "Sunset",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 47.9961,
+          "lng": 7.8583
+        }
+      },
+      {
+        "name": "Günterstal & Sternwald",
+        "type": "Forest trails",
+        "why": "A leafy southern suburb where tram line 2 ends and forest walks begin straight away.",
+        "bestTime": "Spring or autumn",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 47.9719,
+          "lng": 7.8497
+        }
+      },
+      {
+        "name": "Vauban district",
+        "type": "Eco quarter",
+        "why": "A famous car-light, solar eco-neighbourhood that draws urban planners from abroad.",
+        "bestTime": "Weekday daytime",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 47.9764,
+          "lng": 7.8197
+        }
+      },
+      {
+        "name": "St. Peter im Schwarzwald",
+        "type": "Baroque abbey village",
+        "why": "A baroque abbey in a quiet upland valley, an easy bus ride into the hills.",
+        "bestTime": "Summer",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 48.0153,
+          "lng": 8.0297
+        }
+      }
+    ],
+    "rainyDayOptions": [
+      "Augustinermuseum",
+      "Archäologisches Museum Colombischlössle",
+      "Keidel Mineral-Thermalbad spa",
+      "A wine and Flammkuchen afternoon in the old town"
+    ],
+    "coordinates": {
+      "lat": 47.999,
+      "lng": 7.8421
+    }
+  },
+  {
+    "id": "trier",
+    "name": "Trier",
+    "federalState": "Rhineland-Palatinate",
+    "region": "Moselle valley",
+    "destinationType": "old-town",
+    "tagline": "Germany's oldest city, where Roman ruins still anchor the streets.",
+    "summary": "Trier was a Roman imperial capital, and that past is still standing: a black city gate, baths, an amphitheatre and a basilica all within a short walk. It sits on the Moselle among steep riesling vineyards, so a wine afternoon is never far. Quieter than the famous old towns, with a deep layer of history under everything.",
+    "moodTags": [
+      "Old towns",
+      "History",
+      "Museums",
+      "Villages",
+      "Hidden gems",
+      "Must-see classics"
+    ],
+    "bestFor": [
+      "history and Roman fans",
+      "wine lovers",
+      "Moselle trips",
+      "slow culture weekends"
+    ],
+    "avoidIf": [
+      "you want mountains or beaches",
+      "you need lively big-city nightlife"
+    ],
+    "idealDays": [
+      2,
+      3
+    ],
+    "startingCityFit": [
+      "Cologne",
+      "Frankfurt",
+      "Düsseldorf"
+    ],
+    "publicTransportFriendlyScore": 76,
+    "familyFriendlyScore": 66,
+    "soloFriendlyScore": 72,
+    "hiddenGemScore": 52,
+    "mustSeeScore": 74,
+    "natureScore": 50,
+    "cultureScore": 82,
+    "historyScore": 94,
+    "cityVibeScore": 50,
+    "hikingDifficulty": "easy",
+    "heightExposure": "low",
+    "weatherSensitivity": 46,
+    "bestSeasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Porta_Nigra_Trier.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Trier"
+    },
+    "topPOIs": [
+      {
+        "name": "Porta Nigra",
+        "type": "Roman gate",
+        "why": "A huge blackened Roman city gate, the best-preserved north of the Alps and the city's symbol.",
+        "practicalNote": "You can go inside and climb it with a ticket; the square outside is free to enjoy.",
+        "coordinates": {
+          "lat": 49.7597,
+          "lng": 6.6444
+        }
+      },
+      {
+        "name": "Trierer Dom",
+        "type": "Cathedral",
+        "why": "Germany's oldest cathedral, built on Roman foundations, beside the elegant Liebfrauenkirche.",
+        "practicalNote": "Free entry; the cathedral treasury has a small fee.",
+        "coordinates": {
+          "lat": 49.7558,
+          "lng": 6.6436
+        }
+      },
+      {
+        "name": "Kaiserthermen",
+        "type": "Roman baths",
+        "why": "The towering brick ruins of an imperial bath complex you can walk through and under.",
+        "practicalNote": "Ticketed; the underground service tunnels are the highlight.",
+        "coordinates": {
+          "lat": 49.7522,
+          "lng": 6.6442
+        }
+      },
+      {
+        "name": "Konstantinbasilika",
+        "type": "Roman hall",
+        "why": "Constantine's vast brick throne hall, now a stark Protestant church with astonishing scale.",
+        "practicalNote": "Free; the interior is almost empty, which makes the size hit harder.",
+        "coordinates": {
+          "lat": 49.7536,
+          "lng": 6.6433
+        }
+      },
+      {
+        "name": "Amphitheater",
+        "type": "Roman arena",
+        "why": "A grassy Roman amphitheatre on the edge of town with cellars where animals were kept.",
+        "practicalNote": "Ticketed; a short walk uphill from the baths.",
+        "coordinates": {
+          "lat": 49.7506,
+          "lng": 6.65
+        }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Mariensäule viewpoint",
+        "type": "Viewpoint",
+        "why": "A hilltop Marian column across the Moselle with a sweeping view back over the whole city.",
+        "bestTime": "Late afternoon",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.7522,
+          "lng": 6.6228
+        }
+      },
+      {
+        "name": "Karl-Marx-Haus",
+        "type": "Museum house",
+        "why": "The birthplace of Karl Marx, now a small thoughtful museum, oddly under-visited by Germans.",
+        "bestTime": "Weekday morning",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.7542,
+          "lng": 6.6389
+        }
+      },
+      {
+        "name": "Barbarathermen",
+        "type": "Roman baths ruin",
+        "why": "A second, lesser-known Roman bath ruin viewed from raised walkways, almost always empty.",
+        "bestTime": "Anytime daytime",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.7497,
+          "lng": 6.6361
+        }
+      },
+      {
+        "name": "Petrisberg",
+        "type": "Hill park",
+        "why": "A green hill above the amphitheatre with vineyard edges and a quiet panorama over Trier.",
+        "bestTime": "Spring or autumn",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 49.7494,
+          "lng": 6.6594
+        }
+      }
+    ],
+    "rainyDayOptions": [
+      "Rheinisches Landesmuseum Trier (Roman finds)",
+      "Stadtmuseum Simeonstift by the Porta Nigra",
+      "Karl-Marx-Haus museum",
+      "A riesling tasting in a Moselle wine bar"
+    ],
+    "coordinates": {
+      "lat": 49.7596,
+      "lng": 6.6442
+    }
+  },
+  {
+    "id": "cologne",
+    "name": "Cologne",
+    "federalState": "North Rhine-Westphalia",
+    "region": "Rhineland",
+    "destinationType": "city",
+    "tagline": "A Gothic cathedral, a working river, and a warm-hearted Rhineland city.",
+    "summary": "Cologne is built around its twin-spired cathedral, but its real character is the open, talkative Rhineland mood you meet in the brewery taverns over a small glass of Kölsch. Roman roots, Romanesque churches and a busy riverfront mix with a strong arts and carnival scene. It is big, friendly and very easy to reach.",
+    "moodTags": [
+      "Big city vibe",
+      "History",
+      "Museums",
+      "Old towns",
+      "Must-see classics",
+      "Family-friendly"
+    ],
+    "bestFor": [
+      "first-time visitors",
+      "city breaks",
+      "museum and art lovers",
+      "families"
+    ],
+    "avoidIf": [
+      "you want quiet nature",
+      "you dislike crowds at the cathedral and station"
+    ],
+    "idealDays": [
+      2,
+      3
+    ],
+    "startingCityFit": [
+      "Cologne",
+      "Düsseldorf",
+      "Frankfurt"
+    ],
+    "publicTransportFriendlyScore": 95,
+    "familyFriendlyScore": 82,
+    "soloFriendlyScore": 86,
+    "hiddenGemScore": 26,
+    "mustSeeScore": 88,
+    "natureScore": 32,
+    "cultureScore": 86,
+    "historyScore": 84,
+    "cityVibeScore": 88,
+    "hikingDifficulty": "none",
+    "heightExposure": "low",
+    "weatherSensitivity": 36,
+    "bestSeasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "estimatedBudget": "moderate",
+    "heroImage": {
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cologne_Cathedral_at_night.jpg",
+      "author": "Various Commons contributors",
+      "license": "CC BY-SA 4.0",
+      "sourceName": "Wikimedia Commons",
+      "sourceLink": "https://commons.wikimedia.org/wiki/Category:Cologne"
+    },
+    "topPOIs": [
+      {
+        "name": "Kölner Dom",
+        "type": "Cathedral",
+        "why": "A soaring Gothic cathedral, a UNESCO site and Germany's most visited landmark.",
+        "practicalNote": "Entry is free; climbing the 533-step south tower is ticketed and tiring.",
+        "coordinates": {
+          "lat": 50.9413,
+          "lng": 6.9583
+        }
+      },
+      {
+        "name": "Altstadt & Rheinufer",
+        "type": "Old town riverfront",
+        "why": "Colourful gabled houses, the old town hall and a riverside promenade along the Rhine.",
+        "practicalNote": "Lively in the evening; the Kranhäuser harbour buildings are a short walk south.",
+        "coordinates": {
+          "lat": 50.9381,
+          "lng": 6.9617
+        }
+      },
+      {
+        "name": "Museum Ludwig",
+        "type": "Art museum",
+        "why": "A major modern art collection with strong Pop Art and one of the biggest Picasso holdings.",
+        "practicalNote": "Right beside the cathedral; closed Mondays.",
+        "coordinates": {
+          "lat": 50.9408,
+          "lng": 6.9606
+        }
+      },
+      {
+        "name": "Hohenzollernbrücke",
+        "type": "Bridge",
+        "why": "A railway bridge covered in love padlocks with a classic view back to the cathedral.",
+        "practicalNote": "Free pedestrian walkway; great at dusk when the Dom is lit.",
+        "coordinates": {
+          "lat": 50.9417,
+          "lng": 6.9656
+        }
+      },
+      {
+        "name": "Schokoladenmuseum",
+        "type": "Museum",
+        "why": "A chocolate museum on a harbour spit with a chocolate fountain and river views.",
+        "practicalNote": "Popular with families and busy on weekends; book ahead in school holidays.",
+        "coordinates": {
+          "lat": 50.9319,
+          "lng": 6.9636
+        }
+      }
+    ],
+    "hiddenGems": [
+      {
+        "name": "Groß St. Martin & the twelve Romanesque churches",
+        "type": "Churches",
+        "why": "A ring of medieval Romanesque churches most visitors skip while crowding the cathedral.",
+        "bestTime": "Weekday daytime",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 50.9381,
+          "lng": 6.9606
+        }
+      },
+      {
+        "name": "Belgisches Viertel",
+        "type": "Neighbourhood",
+        "why": "A creative quarter of independent shops, cafés and bars away from the tourist core.",
+        "bestTime": "Afternoon and evening",
+        "crowdLevel": "moderate",
+        "coordinates": {
+          "lat": 50.9389,
+          "lng": 6.9347
+        }
+      },
+      {
+        "name": "Rheinpark & Seilbahn",
+        "type": "Park and cable car",
+        "why": "A riverside park reached by a small cable car over the Rhine, a calm break from the centre.",
+        "bestTime": "Sunny afternoon",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 50.9494,
+          "lng": 6.9783
+        }
+      },
+      {
+        "name": "Flora & Botanischer Garten",
+        "type": "Botanical garden",
+        "why": "A lovely free botanical garden and palm house north of the centre, mostly known to locals.",
+        "bestTime": "Spring",
+        "crowdLevel": "quiet",
+        "coordinates": {
+          "lat": 50.9583,
+          "lng": 6.9722
+        }
+      }
+    ],
+    "rainyDayOptions": [
+      "Museum Ludwig",
+      "Römisch-Germanisches Museum (Roman Cologne)",
+      "Schokoladenmuseum",
+      "A Kölsch and Halve Hahn in a traditional brewery tavern"
+    ],
+    "coordinates": {
+      "lat": 50.9375,
+      "lng": 6.9603
+    }
+  }
+]
